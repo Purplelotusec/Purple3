@@ -1,7 +1,56 @@
 {
-  "generated_at": "2026-11-28T16:04:57.815955+00:00",
+  "generated_at": "2026-11-29T16:10:10.901892+00:00",
   "model": "llama3.2:3b",
   "search_backend": "DuckDuckGo via duckduckgo-search (open source, no API key)",
-  "digest_markdown": "No sources were found in this run \u2014 check back after the next scheduled run.",
-  "sources": []
+  "digest_markdown": "Here's a bullet digest of the article:\n\n**Microsoft's Agent Framework PyPI Package Compromised**\n\n* Hackers compromised Microsoft's official Agent Framework Python package on PyPI, publishing two malicious versions designed to steal cloud credentials and other sensitive information.\n* The malicious versions, 1.26.1 and 1.26.2, contained a credential stealer that could run during normal Python startup, even if an application never imported Agent Framework.\n* The stealer targeted Azure identities, GitHub credentials, and secrets used in automated builds.\n\n**How the Attack Worked**\n\n* The attackers repacked the clean wheel locally and published the malicious versions with a .pth startup hook that runs a background credential stealer every time Python starts.\n* The stealer searched environment variables, readable process data, and local files for secrets, including Azure CLI data, Azure DevOps agent credentials, Git credential stores, Docker, and npm configuration.\n* The stealer also searched for Azure instance metadata and retained up to 8,000 characters of the response.\n\n**Impact**\n\n* The attack exposed Azure and GitHub Actions credentials, as well as secrets used in automated builds.\n* The compromised package was available on PyPI for a short period, and both versions were removed by 21:16 UTC.\n* The attack highlights the importance of keeping dependencies up-to-date and using secure package managers.\n\n**Prevention and Mitigation**\n\n* Microsoft recommends pinning GitHub Actions to specific commit hashes instead of version numbers.\n* Users should rotate any secrets used between March 14th and 15th.\n* Review workflows for unexpected output in the 'changed-files' section.\n* Update workflows referencing the compromised commit by SHA immediately.\n* Ensure you're using a tagged version (e.g., v35, v44.5.1).\n\n**Related Attacks**\n\n* A similar attack targeting the elementary-data PyPI package was documented by Cyber Security News.\n* A supply chain attack targeting the tj-actions/changed-files GitHub Action exposed CI/CD secrets from thousands of repositories.",
+  "sources": [
+    {
+      "title": "Worldwide software supply chain attacks tracker (updated ...",
+      "url": "https://www.comparitech.com/software-supply-chain-attacks/"
+    },
+    {
+      "title": "What 5,400 Malicious npm Packages Reveal about Software ...",
+      "url": "https://www.databricks.com/blog/what-5400-malicious-npm-packages-reveal-about-software-supply-chain-risk-2026"
+    },
+    {
+      "title": "open source - TechCrunch",
+      "url": "https://techcrunch.com/tag/open-source/"
+    },
+    {
+      "title": "November 2026 Attacks Timeline: Day-by-Day Tracker | Beam",
+      "url": "https://www.agentbeam.com/blog/november-2026-attacks-timeline"
+    },
+    {
+      "title": "Thousands of Node Developers Compromised by Malware in ...",
+      "url": "https://dailysecurityreview.com/security-spotlight/thousands-of-node-developers-compromised-by-malware-in-popular-npm-packages/"
+    },
+    {
+      "title": "What 5,400 Malicious npm Packages Reveal about Software ...",
+      "url": "https://welcome.ai/content/what-5400-malicious-npm-packages-reveal-about-software-supply-chain-risk-in-2026"
+    },
+    {
+      "title": "What Is Compromised npm Package? Definition & Examples",
+      "url": "https://nhimg.org/glossary/compromised-npm-package/"
+    },
+    {
+      "title": "Attackers Compromise Microsoft's Agent Framework PyPI Package ...",
+      "url": "https://thehackernews.com/2026/11/attackers-compromise-microsofts-agent.html"
+    },
+    {
+      "title": "Microsoft\u2019s Agent Framework PyPI Package Hacked to Steal ...",
+      "url": "https://cybersecuritynews.com/microsofts-agent-framework-pypi-package/"
+    },
+    {
+      "title": "Microsoft\u2019s Agent Framework PyPI package compromised to steal ...",
+      "url": "https://www.bleepingcomputer.com/news/security/microsofts-agent-framework-pypi-package-compromised-to-steal-credentials/"
+    },
+    {
+      "title": "Microsoft's agent-framework Hijacked on PyPI via Silent .pth ...",
+      "url": "https://research.jfrog.com/post/agent-framework-hijack/"
+    },
+    {
+      "title": "GitHub Action Supply Chain Attack Exposes CI/CD Secrets",
+      "url": "https://dailysecurityreview.com/security-spotlight/github-action-supply-chain-attack-exposes-ci-cd-secrets/"
+    }
+  ]
 }
