@@ -1,56 +1,56 @@
 {
-  "generated_at": "2026-11-30T20:05:47.745318+00:00",
+  "generated_at": "2026-12-02T04:15:03.289897+00:00",
   "model": "llama3.2:3b",
   "search_backend": "DuckDuckGo via duckduckgo-search (open source, no API key)",
-  "digest_markdown": "I couldn't find any information on notable open-source software supply chain attacks or compromises in the provided excerpts.",
+  "digest_markdown": "Here's a summary of the articles:\n\n**Microsoft's Agent Framework PyPI Package Compromised**\n\n* Hackers compromised Microsoft's official Agent Framework Python package on PyPI, publishing two malicious versions.\n* The malicious versions, 1.26.1 and 1.26.2, contained a credential stealer that could run during normal Python startup, even if an application never imported Agent Framework.\n* The stealer targeted Azure identities, GitHub credentials, and secrets used in automated builds.\n\n**Microsoft\u2019s Agent Framework PyPI Package Hacked to Steal Credentials**\n\n* Attackers hijacked Microsoft's agent-package PyPI framework with two malicious versions to drop a credential-stealing payload.\n* The malicious versions were published on PyPI on November 17, 2026, and were removed by November 21, 2026.\n* The stealer targeted Azure identities, GitHub credentials, and secrets used in automated builds.\n\n**GitHub Action Supply Chain Attack Exposes CI/CD Secrets**\n\n* A serious supply chain attack targeting the widely used tj-actions/changed-files GitHub Action exposed CI/CD secrets from thousands of repositories.\n* The attack involved a malicious commit added on March 14, 2025, at 4:00 PM UTC, which dumped CI/CD secrets from the Runner Worker process into the repositories of projects using the action.\n* The vulnerability was particularly impactful because publicly accessible workflow logs made these stolen secrets easily viewable.\n\n**Microsoft\u2019s PyPI Agent Framework Attacked to Drop Credential Stealer**\n\n* Attackers compromised Microsoft's agent-package PyPI framework with two malicious versions to drop a credential-stealer payload.\n* The malicious versions were published on PyPI on November 17, 2026, and were removed by November 21, 2026.\n* The stealer targeted Azure identities, GitHub credentials, and secrets used in automated builds.\n\n**Microsoft\u2019s Agent Framework PyPI Package Compromised to Steal Credentials**\n\n* Hackers compromised Microsoft's official Agent Framework Python package on PyPI, publishing two malicious versions.\n* The malicious versions, 1.26.1 and 1.26.2, contained a credential stealer that could run during normal Python startup, even if an application never imported Agent Framework.\n* The stealer targeted Azure identities, GitHub credentials, and secrets used in automated builds.\n\n**Key Takeaways**\n\n* Attackers compromised Microsoft's Agent Framework Python package on PyPI, publishing two malicious versions.\n* The malicious versions contained a credential stealer that targeted Azure identities, GitHub credentials, and secrets used in automated builds.\n* The attack highlights the importance of keeping software up-to-date and using secure practices to protect against supply chain attacks.\n* GitHub has taken steps to mitigate the impact of the attack, including removing the compromised action and restoring the repository.",
   "sources": [
     {
-      "title": "Opendoor Technologies Inc. (OPEN) Stock Price, News, Quote &...",
-      "url": "https://finance.yahoo.com/quote/OPEN/?fr=sycsrp_catchall"
+      "title": "Worldwide software supply chain attacks tracker (updated ...",
+      "url": "https://www.comparitech.com/software-supply-chain-attacks/"
     },
     {
-      "title": "The home of free learning from The Open University",
-      "url": "https://www.open.edu/openlearn/"
+      "title": "open source - TechCrunch",
+      "url": "https://techcrunch.com/tag/open-source/"
     },
     {
-      "title": "Online Learning Courses and Adult Education - The Open University",
-      "url": "https://www.open.ac.uk/"
+      "title": "Software Supply-Chain Attacks: What Is Happening Now",
+      "url": "https://www.mafurad.com/blog/software-supply-chain-attacks-what-is-happening-now-20261128"
     },
     {
-      "title": "&Open Home",
-      "url": "https://andopen.co/"
+      "title": "What 5,400 Malicious npm Packages Reveal about Software ...",
+      "url": "https://www.databricks.com/blog/what-5400-malicious-npm-packages-reveal-about-software-supply-chain-risk-2026"
     },
     {
-      "title": "NPM - Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/NPM"
+      "title": "Python Package Security - Lightwell Package Catalog",
+      "url": "https://www.bing.com/aclick?ld=e8RbcMSl4gdVFp9a4vkMv4gjVUCUy6rpXgOFzPOSbsEyXqyP9NLZFxgDSnbSGQK7WsseFlDllwsBtd3Se6_tdqLLhydUP10RZk9xzsadoGAjq6-VYl3IdyZmcg-TWqQtT7gTqQc2QBrBILjlpXISEEGuPlBgNlqZ8-vLked3GNnX1t_cHgtHpOBKx7hnfbHZ-PqHEist11dR_JDyQMI4Re1DBEeGc&u=aHR0cHMlM2ElMmYlMmZhZC5kb3VibGVjbGljay5uZXQlMmZzZWFyY2hhZHMlMmZsaW5rJTJmY2xpY2slM2ZsaWQlM2Q0MzcwMDA4NDM0MTU4MDkzNyUyNmRzX3Nfa3dnaWQlM2Q1ODcwMDAwOTEyNjA4MjEyMSUyNmRzX2FfY2lkJTNkNDA1NTA3ODI5JTI2ZHNfYV9jYWlkJTNkMjQyMTQ3NzMyODclMjZkc19hX2FnaWQlM2QyMDA4ODkxODM5NzglMjZkc19hX2xpZCUzZGt3ZC00NzU3NjMzNzI1MzYlMjYlMjZkc19lX2FkaWQlM2Q4MTAyMDQxMTAxNDYyOCUyNmRzX2VfdGFyZ2V0X2lkJTNka3dkLTgxMDIwNjg4ODA2NzgyJTNhbG9jLTE5MCUyNiUyNmRzX2VfbmV0d29yayUzZG8lMjZkc191cmxfdiUzZDIlMjZkc19kZXN0X3VybCUzZGh0dHBzJTNhJTJmJTJmd3d3LmlibS5jb20lMmZwcm9kdWN0cyUyZmxpZ2h0d2VsbCUzZnV0bV9jb250ZW50JTNkU1JDV1clMjZwMSUzZFNlYXJjaCUyNnA0JTNkNDc1NzYzMzcyNTM2JTI2cDUlM2RwJTI2cDklM2QyMDA4ODkxODM5NzglMjZnY2xpZCUzZGJkZThmOWEyMGQ1ZDE2ZjExNDc2OTJhZDk3ODYyY2QwJTI2Z2Nsc3JjJTNkM3AuZHMlMjYlMjZtc2Nsa2lkJTNkYmRlOGY5YTIwZDVkMTZmMTE0NzY5MmFkOTc4NjJjZDA&rlid=bde8f9a20d5d16f1147692ad97862cd0"
     },
     {
-      "title": "npm | Home",
-      "url": "https://www.npmjs.com/"
+      "title": "Malware Endpoint Security - Your Endpoints, Our Experts",
+      "url": "https://www.bing.com/aclick?ld=e8Q5dpFCeLH_1eEIyv_p7hoTVUCUycNz7HEm37IA2oWHwCpAHawrFYXeRWTKN4-iVkrFIoBhKzsEKX1khGzEIdz-umcNRnjbzYD8gPAtE2Ek2f_rVBQhkIXDQ29Fyky0z3njRv9b2sE17cK1WyXo5TYZ51o0f5EiyAeq8zdquuPaO1b6GYYz4uyqTlpNCaweMsifSfPdZoIvcgOEKfrG5gMqwpaZA&u=aHR0cHMlM2ElMmYlMmZ3d3cuaHVudHJlc3MuY29tJTJmZWRyLWZyZWUtdHJpYWwlM2Z1dG1fc291cmNlJTNkYmluZyUyNnV0bV9tZWRpdW0lM2RjcGMlMjZ1dG1fY2FtcGFpZ24lM2RCaW5nLUJvRnUtTkEtU2VhcmNoLU5vbkJyYW5kLVBNLUVORy1Db3JlLUVEUiUyNnV0bV90ZXJtJTNkZWRyJTI2Y2FtcGFpZ25pZCUzZDU2Nzk0NjcyMyUyNmFkZ3JvdXBpZCUzZDExNzQyODAxNzAyNTc3NzglMjZhZGlkJTNkNzMzOTI3NjY0Njk3MjklMjZoc2FfYWNjJTNkZjEwNzl3Y2IlMjZoc2FfY2FtJTNkNTY3OTQ2NzIzJTI2aHNhX2dycCUzZDExNzQyODAxNzAyNTc3NzglMjZoc2FfYWQlM2Q3MzM5Mjc2NjQ2OTcyOSUyNmhzYV9rdyUzZGVkciUyNmhzYV9tdCUzZGIlMjZoc2FfbmV0JTNkQmluZ0FkcyUyNmhzYV9zcmMlM2RvJTI2aHNhX3RndCUzZGt3ZC03MzM5MjgwMjk4MDc3MiUzYWxvYy0xOTAlMjZoc2FfdmVyJTNkMyUyNmhudCUzZHV1dmJzdXh2eWM1ZCUyNm1zY2xraWQlM2Q5Nzk1MDM3OWMxNTcxN2FmMjJlMzY4NzY1YjhjYzJkYQ&rlid=97950379c15717af22e368765b8cc2da"
     },
     {
-      "title": "Downloading and installing Node.js and npm - npm Docs",
-      "url": "https://docs.npmjs.com/downloading-and-installing-node-js-and-npm/"
+      "title": "Malware Scanner & Removal - Updated 5 Minutes Ago",
+      "url": "https://www.bing.com/aclick?ld=e8glb7NiE5oHOzP2EkbLZEzDVUCUw0QAf36P4zuXdPUARIXVEH4-OjhoL0incVWR6OU6UtSu0xAWh88bCgRikm6x0-FaXabsbVAR0kdKMWLJvFv0h_c0Anm9J2BknI1kfjIRk8b09SI5CHKrJT90LSm3BfT6pohMZ9vFgy6Cx694-f0LL9QnsAtgjka_y7P7DXQDPPQuNDUInu9-9JTHD_qMPoVno&u=aHR0cHMlM2ElMmYlMmZ3d3cuYW50aXZpcnVzbGlzdC5jb20lMmZiZXN0LW1hbHdhcmUtcHJvdGVjdGlvbiUyZiUzZmxwJTNkZGVmYXVsdCUyNnV0bV9zb3VyY2UlM2RtaWNyb3NvZnQlMjZ1dG1fbWVkaXVtJTNkY3BjJTI2c2d2X21lZGl1bSUzZHNlYXJjaCUyNnV0bV9jYW1wYWlnbiUzZDY4ODcxMTg2NiUyNnV0bV9jb250ZW50JTNkMTI3NTQzNTE0NjA5MDM2NiUyNnV0bV90ZXJtJTNkaG93JTI1MjB0byUyNTIwZ2V0JTI1MjByaWQlMjUyMG9mJTI1MjBtYWx3YXJlJTI2Y2lkJTNkNzk3MTQ4MTg4MTIwNzYlMjZwbCUzZCUyNmZlZWRpdGVtaWQlM2QlMjZ0YXJnZXRpZCUzZGt3ZC03OTcxNTIwMzkwMjQ5MiUzYWxvYy0xOTAlMjZtdCUzZHAlMjZuZXR3b3JrJTNkbyUyNmRldmljZSUzZGMlMjZhZHBvcyUzZCUyNnAxJTNkJTI2cDIlM2QlMjZnZW9pZCUzZDY3MTEzJTI2c2d2X21zY2xraWQlM2QzZTIwOTc5YTcwMzAxOTFlYWUxMWZjOTVlYWViZTQwZCUyNm1zY2xraWQlM2QzZTIwOTc5YTcwMzAxOTFlYWUxMWZjOTVlYWViZTQwZA&rlid=3e20979a7030191eae11fc95eaebe40d"
     },
     {
-      "title": "npm - npm",
-      "url": "https://www.npmjs.com/package/npm"
+      "title": "Attackers Compromise Microsoft's Agent Framework PyPI Package ...",
+      "url": "https://thehackernews.com/2026/11/attackers-compromise-microsofts-agent.html"
     },
     {
-      "title": "Python Package Index - Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Python_Package_Index"
+      "title": "Microsoft\u2019s Agent Framework PyPI Package Hacked to Steal ...",
+      "url": "https://cybersecuritynews.com/microsofts-agent-framework-pypi-package/"
     },
     {
-      "title": "PyPI \u00b7 The Python Package Index",
-      "url": "https://pypi.org/"
+      "title": "Microsoft\u2019s Agent Framework PyPI package compromised to steal ...",
+      "url": "https://www.bleepingcomputer.com/news/security/microsofts-agent-framework-pypi-package-compromised-to-steal-credentials/"
     },
     {
-      "title": "pip \u00b7 PyPI",
-      "url": "https://pypi.org/project/pip/"
+      "title": "Microsoft\u2019s PyPI Agent Framework Attacked to Drop Credential ...",
+      "url": "https://securityboulevard.com/2026/11/microsofts-pypi-agent-framework-attacked-to-drop-credential-stealer/"
     },
     {
-      "title": "The Python Package Index (PyPI) \u2014 Python 3.11.18 documentation",
-      "url": "https://docs.python.org/3.11/distutils/packageindex.html"
+      "title": "GitHub Action Supply Chain Attack Exposes CI/CD Secrets",
+      "url": "https://dailysecurityreview.com/security-spotlight/github-action-supply-chain-attack-exposes-ci-cd-secrets/"
     }
   ]
 }
