@@ -1,7 +1,56 @@
 {
-  "generated_at": "2026-12-04T15:46:34.823325+00:00",
+  "generated_at": "2026-12-05T16:17:20.325814+00:00",
   "model": "llama3.2:3b",
   "search_backend": "DuckDuckGo via duckduckgo-search (open source, no API key)",
-  "digest_markdown": "No sources were found in this run \u2014 check back after the next scheduled run.",
-  "sources": []
+  "digest_markdown": "The article discusses a series of software supply chain attacks that have compromised tens of thousands of GitHub repositories, including organization-owned ones. The attacks, which are reminiscent of the GhostAction campaign, use a malicious GitHub Actions workflow to steal credentials from affected repositories and send them to an external server.\n\nHere are the key points from the article:\n\n1. **Malicious GitHub Actions workflow**: A malicious GitHub Actions workflow was pushed to hundreds of repositories by two GitHub accounts, 'henrywoo' and 'kitao', on October 8, 2026.\n2. **Stealing credentials**: The workflow steals credentials from affected repositories and sends them to an external server at 193.32.204[.]199 over HTTP.\n3. **Infection vectors**: The malicious file was found in tens of thousands of repositories, including ones where 'henrywoo' or 'kitao' have write access.\n4. **Affected repositories**: The affected repositories include AI GitHub projects created by 'henrywoo', an Uber-owned project, and other repositories where developers publish and distribute software packages.\n5. **Automated attack**: The activity appears automated rather than manually targeted, suggesting that the attackers systematically enumerated every repository they could access.\n6. **Expanding GhostAction's capabilities**: This latest version of the GhostAction campaign expands what the attackers can steal, including secrets stored in GitHub repositories.\n7. **Supply chain attack**: The attack is a classic example of a supply chain attack, where an attacker compromises a software package or library to steal sensitive information.\n\nThe article highlights the importance of monitoring and securing software packages and libraries, as well as being cautious of automated workflows and GitHub Actions. It also emphasizes the need for developers to regularly review and update their dependencies to prevent such attacks.",
+  "sources": [
+    {
+      "title": "Worldwide software supply chain attacks tracker (updated ...",
+      "url": "https://www.comparitech.com/software-supply-chain-attacks/"
+    },
+    {
+      "title": "What 5,400 Malicious npm Packages Reveal about Software ...",
+      "url": "https://www.databricks.com/blog/what-5400-malicious-npm-packages-reveal-about-software-supply-chain-risk-2026"
+    },
+    {
+      "title": "What 5,400 Malicious npm Packages Reveal about Software ...",
+      "url": "https://welcome.ai/content/what-5400-malicious-npm-packages-reveal-about-software-supply-chain-risk-in-2026"
+    },
+    {
+      "title": "LiteLLM Supply Chain Attack: 7 Wheels, 2 Hours [2026]",
+      "url": "https://shattered.io/litellm-supply-chain-attack-pypi-ovhcloud-cli-2026/"
+    },
+    {
+      "title": "Secure npm Packages - Block Malicious npm Packages",
+      "url": "https://www.bing.com/aclick?ld=e8hF7L-JBi8mYxLxdxNvQS4zVUCUxotXvj9e2CUESop_1cv4flHl3INVmcEVZU7Urqys9qjFtK4U65xiilW9x6QVpH84ioPvAYVlHgnDEnDJTKF4l-0b-VpCWgVsNHeGOut_d74hHpegO8mkHMxxl3PUfQlrJa3iqBoNvNSAf0YCm1tMxb2aq6SOnnNi5tln3mq9UDmWOx3wE0vhy8diPCbJTa0a0&u=aHR0cHMlM2ElMmYlMmZ3d3cuY2hhaW5ndWFyZC5kZXYlMmZwcm9kdWN0cyUyZmxpYnJhcmllcyUyZmphdmFzY3JpcHQlM2Z1dG1fYWQlM2Q3MzU5ODkzNzQ5MTMxNSUyNm1zY2xraWQlM2Q5NTg1NjllYWM0N2MxYmIyMmZmMDAyZmVmY2VlNzRkMyUyNnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jYW1wYWlnbiUzZGJnX3NfYW1lcl9hY3FfZ2VuZXJpY19ib2YlMjZ1dG1fdGVybSUzZG1hbHdhcmUlMjUyMG5wbSUyNTIwcGFja2FnZSUyNnV0bV9jb250ZW50JTNkbGlicmFyaWVzX25wbQ&rlid=958569eac47c1bb22ff002fefcee74d3"
+    },
+    {
+      "title": "Thousands of Node Developers Compromised by Malware in ...",
+      "url": "https://dailysecurityreview.com/security-spotlight/thousands-of-node-developers-compromised-by-malware-in-popular-npm-packages/"
+    },
+    {
+      "title": "Hackers Hijack 10 npm Packages to Spread PolinRider Malware ...",
+      "url": "https://cybersecuritynews.com/hackers-hijack-10-npm-packages-to-spread-polinrider-malware-using-ethereum-blockchain/"
+    },
+    {
+      "title": "Microsoft\u2019s Agent Framework PyPI Package Hacked to Steal ...",
+      "url": "https://cybersecuritynews.com/microsofts-agent-framework-pypi-package/"
+    },
+    {
+      "title": "Microsoft\u2019s Agent Framework PyPI package compromised to steal ...",
+      "url": "https://www.bleepingcomputer.com/news/security/microsofts-agent-framework-pypi-package-compromised-to-steal-credentials/"
+    },
+    {
+      "title": "Attackers Compromise Microsoft's Agent Framework PyPI Package ...",
+      "url": "https://thehackernews.com/2026/11/attackers-compromise-microsofts-agent.html"
+    },
+    {
+      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to ...",
+      "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html"
+    },
+    {
+      "title": "New Supply Chain Attack Compromises Tens of Thousands of ...",
+      "url": "https://www.infosecurity-magazine.com/news/supply-chain-attack-thousands/"
+    }
+  ]
 }
