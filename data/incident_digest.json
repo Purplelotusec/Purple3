@@ -1,56 +1,56 @@
 {
-  "generated_at": "2026-12-07T20:42:11.610762+00:00",
+  "generated_at": "2026-12-08T19:26:48.929825+00:00",
   "model": "llama3.2:3b",
   "search_backend": "DuckDuckGo via duckduckgo-search (open source, no API key)",
-  "digest_markdown": "Here is a summary of the article:\n\n**Microsoft's Agent Framework PyPI Package Compromised**\n\n* Hackers compromised Microsoft's official Agent Framework Python package on PyPI, publishing two malicious versions designed to steal cloud credentials and other sensitive information.\n* Versions 1.26.1 and 1.26.2 contained a credential stealer that could run during normal Python startup, even if an application never imported Agent Framework.\n* The malware targeted Azure identities, GitHub credentials, and secrets used in automated builds.\n\n**DevGating: A Novel Technique Using Python Dependencies as Keys**\n\n* An \"active and evolving\" campaign targeting PyPI repository has been found to employ a novel technique dubbed DevGating, which uses the victim's Python dependencies as a key to unlock the payload.\n* The campaign has been active since September 25, 2026, and spans four waves and eight packages.\n* The malware uses the name of a module loaded alongside 'requests' to decrypt its payload.\n\n**Supply Chain Attack Compromises Tens of Thousands of GitHub Repositories**\n\n* Security researchers at Socket have uncovered a new software supply chain attack that has affected tens of thousands of GitHub repositories, including organization-owned ones.\n* The attack uses a malicious GitHub Actions workflow that steals credentials from affected repositories and sends them to an external server.\n* The workflow is designed to look like a legitimate security tool, making it difficult to detect.\n\n**Other Details**\n\n* The malicious releases were published under the legitimate Microsoft-associated PyPI publisher, not under a lookalike name.\n* The first malicious release appeared only as a wheel, a ready-to-install Python package, rather than alongside a source archive and a matching agent-framework-core release.\n* The attack is reminiscent of GhostAction, a malicious campaign discovered by GitGuardian in September 2025 and reappeared in October 2026.",
+  "digest_markdown": "The article discusses a recent supply chain attack on GitHub repositories, known as the \"GhostAction\" attack. Here are the key points:\n\n**Attack Details**\n\n* The attack began on November 10, 2026, and targeted tens of thousands of GitHub repositories.\n* The attackers used stolen GitHub credentials to push malicious workflow code into the repositories.\n* The malicious code collected sensitive secrets from the GitHub Actions environment and exfiltrated them via a curl POST request to a server controlled by the attackers.\n\n**Impact**\n\n* At least 1,806 repositories were affected, with 3,325 secrets stolen, including:\n\t+ PyPI tokens\n\t+ npm tokens\n\t+ DockerHub tokens\n\t+ GitHub tokens\n\t+ Cloudflare API tokens\n\t+ AWS access keys\n\t+ Database credentials\n* The attack compromised nine npm packages and 15 PyPI packages, raising concerns that malicious or trojanized versions could be released if the exposed secrets are not revoked.\n\n**Scope**\n\n* The attack was not limited to a single repository, but was part of a much larger operation.\n* At least 817 repositories were affected, with malicious commits deployed across different projects.\n* 573 repositories were directly alerted via GitHub issues opened by GitGuardian, while 100 repositories had already detected the compromise and removed the malicious code.\n\n**Mitigation**\n\n* GitHub recommends that users treat every secret and cloud role available to an affected workflow as compromised and rotate them.\n* Users should also check Azure for unexpected federated credentials and AWS for open trust policies.\n\n**Indicators of Compromise**\n\n* IP addresses: 194.150.166[.]244:8080/exfil and 18.143.168[.]96:8080/exfil\n* Branches: wfx-docs, chore/[a-z0-9]{8}, ci-check-[0-9]{4}\n* PR title: docs: dependency audit notes\n* Commits: ci: refresh build cache; ci: restore\n\n**Conclusion**\n\nThe GhostAction attack highlights the importance of monitoring and securing GitHub repositories, as well as the potential risks of supply chain attacks. It is essential for developers and organizations to take proactive measures to protect their repositories and secrets from such attacks.",
   "sources": [
     {
-      "title": "Worldwide software supply chain attacks tracker (updated daily)",
-      "url": "https://www.comparitech.com/software-supply-chain-attacks/"
+      "title": "Over 416 npm package versions compromised in\u2026 \u00b7 Deniz Genc",
+      "url": "/go/v1/AS93Hv5I0NyDaxhZjAHzE6bByuokbAl0GRomKghUgekGplCROsGKtZGIy1ax3NlUQbAMwn6ROWPgiLG_7fCd4AM2JaVMKfHsFlGMFfSAoPwBvUdJWBX8z3XjZqN0JIlckNaivaGXVxj3R2_dQaImXOhsYRhFxOJcJ4Rk7HG4ViZODdZ9oh8c6bZ9kTVpgda3k-gS4r2Po3jgyxWVIxerWVmrXkMPmLstPx2NQfvXpxT4ciApsPoZxBt6ODNHBQUusJ172NErbo9-CUJaEwTN3G1aQQM"
     },
     {
-      "title": "TeamPCP: Attacks, Victims and Latest Activity",
-      "url": "https://breachnews.com/threat-actors/teampcp/"
+      "title": "What 5,400 Malicious npm Packages Reveal about Software Supply Chain Risk in 2026 | Databricks Blog",
+      "url": "/go/v1/AS93Hv5I0NyDaxhZjAHzE6bByuokbAl0GRomKghUghU_q24TEl2j1Mrx4Uk02KBmSnWy8B3q55_dK_0dQbWveQv1hQIxkcDhYHBxIvitupXYfAABuoIY2TWoXb6aDMVPsv4sWQ3hsYDoBFikshXkK6C3ofr-JGYEMUjocxAM2rGaWyWCah4ZRP8rxrwMMauLBRAO-A4m7ON7nvuW0_PMm0OyHbgLgX50UAJmemUL8ePyq6RGgHuB0VKH29FmKu8hW0yj1MWgh4uiCwMKCA9A4fzcdtop6ShMTLHDMNaSCAw"
     },
     {
-      "title": "What 5,400 Malicious npm Packages Reveal about Software ...",
-      "url": "https://www.databricks.com/blog/what-5400-malicious-npm-packages-reveal-about-software-supply-chain-risk-2026"
+      "title": "Developer blog tallies hundreds of poisoned npm releases, including Mistral...",
+      "url": "/go/v1/AS93Hv5I0NyDaxhZjAHzE6bByuokbAl0GRomKghUg7YAuxS0qcKGlZ6vgW2vzdw8juKxjfvwtZeqzhO2mEwHV-pmYV3XKXZSjq-BXqcwU4m1u5W5GRIGPwQB93Ja17m3y64r7vyR6bd3YG41JdS2L5zfkwcfAd_ZJ3l5ZtkUvGcgaxqPHyec6h6LBD_SI8PEcc8wfcSoquy_apkInoe1D-PPmGcioLeIq2dkjS3ZXepIeytrwBicOgmBqQIEvBtdk--QEnMRSyUC"
     },
     {
-      "title": "Recent Cyber Attacks 2026: Timeline of Confirmed Incidents",
-      "url": "https://www.stingrai.io/blog/recent-cyber-attacks-2026"
+      "title": "Malicious npm Packages: How to Monitor Your Exposure",
+      "url": "/go/v1/AS93Hv5I0NyDaxhZjAHzE6bByuokbAl0GRomKghUhH60YopVq4stEsTt9uH-MXljtXMYTM54uY_sZS00WY3j8HXS684zEWwliTnWb9__QEp3jjoKvO1qTeglB9eQLufZTgOzuyVIHvmZb-eLm9aZYzGJglC3-EsgIEpUG5U9fmmqAar14Bzhu-z3G5h0W7szQOkBlEI3QB8IDZqMgYl_bH3ItIj7c-JNNF3qN_P0vjp00E_pakxNypVvkKQV2tI8km7QmGum0AQ"
     },
     {
-      "title": "Thousands of Node Developers Compromised by Malware in ...",
-      "url": "https://dailysecurityreview.com/security-spotlight/thousands-of-node-developers-compromised-by-malware-in-popular-npm-packages/"
-    },
-    {
-      "title": "What Is Compromised npm Package? Definition & Examples",
-      "url": "https://nhimg.org/glossary/compromised-npm-package/"
-    },
-    {
-      "title": "Hundreds of NPM Packages Compromised in Self-Replicating ...",
-      "url": "https://dailysecurityreview.com/cyber-security/hundreds-of-npm-packages-compromised-in-self-replicating-supply-chain-attack/"
+      "title": "PyPI Vulnerability Fixes - Python Package Security",
+      "url": "https://www.bing.com/aclick?ld=e81d8l6PeDOXDZbee9msN8iDVUCUy6os7M1NKKHhWwfcSxhzgXE9YZschNhWcZ_66gohRTvJGq7uG5dPr8vLoM5CMOdCw5y0CN1lUcZAY_IKB1OGbikb0e_K2BoIMW7QWTIUCiZFRxPjAdhmxHGCYtnbrGbfHWxEdb_z61-DAoRxXV2V4CLs0uldF31w2dEJi2_5Kb-5nlz1hUmIIXudRIaw43uHc&u=aHR0cHMlM2ElMmYlMmZhZC5kb3VibGVjbGljay5uZXQlMmZzZWFyY2hhZHMlMmZsaW5rJTJmY2xpY2slM2ZsaWQlM2Q0MzcwMDA4NDM0MTU4MDkzNCUyNmRzX3Nfa3dnaWQlM2Q1ODcwMDAwOTEyNjA4MjEyMSUyNmRzX2FfY2lkJTNkNDA1NTA3ODI5JTI2ZHNfYV9jYWlkJTNkMjQyMTQ3NzMyODclMjZkc19hX2FnaWQlM2QyMDA4ODkxODM5NzglMjZkc19hX2xpZCUzZGt3ZC0yNDgwNTgyNjA1ODczJTI2JTI2ZHNfZV9hZGlkJTNkODEwMjA0MTEwMTQ2MjglMjZkc19lX3RhcmdldF9pZCUzZGt3ZC04MTAyMDY4ODgwNjc4MSUzYWxvYy0xOTAlMjYlMjZkc19lX25ldHdvcmslM2RvJTI2ZHNfdXJsX3YlM2QyJTI2ZHNfZGVzdF91cmwlM2RodHRwcyUzYSUyZiUyZnd3dy5pYm0uY29tJTJmcHJvZHVjdHMlMmZsaWdodHdlbGwlM2Z1dG1fY29udGVudCUzZFNSQ1dXJTI2cDElM2RTZWFyY2glMjZwNCUzZDI0ODA1ODI2MDU4NzMlMjZwNSUzZHAlMjZwOSUzZDIwMDg4OTE4Mzk3OCUyNmdjbGlkJTNkMjQ4YWI2OGY5OTVlMWE0YTllZWNkZDk3YzBlYjUwMDMlMjZnY2xzcmMlM2QzcC5kcyUyNiUyNm1zY2xraWQlM2QyNDhhYjY4Zjk5NWUxYTRhOWVlY2RkOTdjMGViNTAwMw&rlid=248ab68f995e1a4a9eecdd97c0eb5003"
     },
     {
       "title": "Attackers Compromise Microsoft's Agent Framework PyPI Package ...",
       "url": "https://thehackernews.com/2026/11/attackers-compromise-microsofts-agent.html"
     },
     {
-      "title": "Microsoft\u2019s Agent Framework PyPI package compromised to steal ...",
-      "url": "https://www.bleepingcomputer.com/news/security/microsofts-agent-framework-pypi-package-compromised-to-steal-credentials/"
+      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to ...",
+      "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html"
     },
     {
       "title": "Microsoft\u2019s Agent Framework PyPI Package Hacked to Steal ...",
       "url": "https://cybersecuritynews.com/microsofts-agent-framework-pypi-package/"
     },
     {
-      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to ...",
-      "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html"
+      "title": "GitHub Action Supply Chain Attack Exposes CI/CD Secrets",
+      "url": "https://dailysecurityreview.com/security-spotlight/github-action-supply-chain-attack-exposes-ci-cd-secrets/"
     },
     {
-      "title": "New Supply Chain Attack Compromises Tens of Thousands of ...",
-      "url": "https://www.infosecurity-magazine.com/news/supply-chain-attack-thousands/"
+      "title": "Hijacked GitHub Accounts Push \u201cwfx\u201d CI Secret Stealer to ...",
+      "url": "https://www.endorlabs.com/learn/github-actions-supply-chain-attack-targeting-ci-secrets-at-scale"
+    },
+    {
+      "title": "GitHub Supply Chain Attack Exposes Developer Secrets as ...",
+      "url": "https://cyberpress.org/github-attack-exposes-secrets/"
+    },
+    {
+      "title": "GhostAction Supply Chain Attack on GitHub Exposes 3,325 ...",
+      "url": "https://dailysecurityreview.com/cyber-security/ghostaction-supply-chain-attack-on-github-exposes-3325-secrets/"
     }
   ]
 }
