@@ -1,56 +1,40 @@
 {
-  "generated_at": "2026-12-09T22:16:43.706838+00:00",
+  "generated_at": "2026-12-10T23:56:36.431953+00:00",
   "model": "llama3.2:3b",
   "search_backend": "DuckDuckGo via duckduckgo-search (open source, no API key)",
-  "digest_markdown": "Here's a summary of the article:\n\n**Microsoft's Agent Framework PyPI Compromised**\n\n* Attackers compromised Microsoft's Agent Framework PyPI package to push a credential stealer.\n* The malicious versions, 1.26.1 and 1.26.2, were published on November 17, 2026, and are designed to run a credential stealer on every Python start.\n* The stealer collects credentials, environment data, and cloud identity tokens and exfiltrates them to a webhook endpoint.\n* The attack uses a .pth file in the site-packages root directory to execute the stealer payload automatically on every interpreter start.\n\n**DevGating: A Novel Technique Using Python Dependencies as Keys**\n\n* An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository uses a novel technique called DevGating.\n* The campaign uses the victim's Python dependencies as a key to unlock the payload.\n* The attacker uses the name of a module loaded alongside 'requests' to decrypt the payload.\n* The final payload establishes persistence by means of a .pth file that ensures it runs automatically when the interpreter starts.\n\n**GitHub Actions SHA Pinning Bypass**\n\n* Attackers demonstrated that SHA pinning is no longer a sufficient barrier on its own.\n* The attackers planted malicious code disguised to appear as if it originated from GitHub's official actions/checkout action.\n* Organizations that believed SHA pinning had immunized them against exactly this class of attack were exposed.\n* The attack shows that operational trust and developer behavior can be exploited to bypass cryptographic controls.\n\n**Recommendations**\n\n* Organizations that use Trivy or GitHub Actions should verify their current posture and act on the guidance below today.\n* SHA pinning is no longer a sufficient barrier on its own, and other controls should be implemented to mitigate software supply chain risk.\n* Developers should be aware of the operational trust and developer behavior that can be exploited to bypass cryptographic controls.",
+  "digest_markdown": "\u2022 Over 416 npm package versions were compromised in a recent attack, with attackers publishing malicious versions of 18 packages, including chalk, debug, and ansi-styles. [1]\n\u2022 In May 2026, attackers published 639 versions of 323 npm packages in about one hour, with the payload stealing secrets. [4]\n\u2022 On October 8, 2026, two GitHub accounts pushed a malicious GitHub Actions workflow to hundreds of repositories, exposing CI/CD secrets. [5]\n\u2022 The malicious workflow used Base64 and hexadecimal encoding to exfiltrate secrets through public job logs. [8]\n\u2022 A recent attack compromised 4,837 hijacked GitHub accounts, exposing CI/CD secrets across 1,806+ repositories. [7]",
   "sources": [
     {
-      "title": "Worldwide software supply chain attacks tracker (updated daily)",
-      "url": "https://www.comparitech.com/software-supply-chain-attacks/"
+      "title": "Over 416 npm package versions compromised in\u2026 \u00b7 Deniz Genc",
+      "url": "/go/v1/AQy6eUVtlXi3axs71AHtfajeVt_gjwCnCKHaOMSagKd2YwdAKb9516sxaRNdH5SOEAL-U3QCjAT0sl5DrFgYRunmURFDqSbPkQClrjHvsiHaV6nULJng2rG2L_D-FbtyDs-uMHvwIBBXXKI5AZB8FNiq2oCo5QROmndot9bMbAf0A6nNqfU39N_0odBzT2cY_g1ggZwD2j3krbuJteTCkZ1waxhOQlR_0KgfjbKyqXqTM7wuxLCkr4yW3CeGcIHYut7lxUJSF7Ra1Sb6wJxY1JpZoQg"
     },
     {
-      "title": "Supply Chain Attack Examples: 2026 Incidents and Lessons ...",
-      "url": "https://panorays.com/blog/supply-chain-attack-examples/"
+      "title": "What 5,400 Malicious npm Packages Reveal about Software Supply Chain Risk in 2026 | Databricks Blog",
+      "url": "/go/v1/AQy6eUVtlXi3axs71AHtfajeVt_gjwCnCKHaOMSagWsrPoBLAVxWzLzTS-lo5bjpsoOTwyVdFFVUe8lrCipms3KFCIY_1rqRaUIIj8GfW2TtvBtFrZO1bun97mXs8glKso3PWfIOdnRSJzkEoVk1nuNuQQA8VW8fgpuO9dVKkFGLyOPkQp_zwGv_Fit67xYo-7CUmYu6ilh7ThWEfEVDQr6_QMOb6u--tnA7VlVVesYN0Y9sTNf9YOK7sMsPWChzGP1qXE2Cyp474XhNnUZx9dmvsLJG828mXZus2aD2gg0"
     },
     {
-      "title": "What 5,400 Malicious npm Packages Reveal about Software ...",
-      "url": "https://www.databricks.com/blog/what-5400-malicious-npm-packages-reveal-about-software-supply-chain-risk-2026"
+      "title": "npm Malware Today: New Malicious Packages and How to Check",
+      "url": "/go/v1/AQy6eUVtlXi3axs71AHtfajeVt_gjwCnCKHaOMSag8G9Y2oujT4r8mEKTQArrHC6GymkmthyuOgF1zRdUbx9UPYAEQYEhkcv8zlwuF-vQsM89gdaVzVl_Voogj-ZLtM4N3pOqkKm8eyiGuDwyqbnZ6a9nWMbPkF08k_3l5fIKkVlXGhUsAkxWNkkYszFE5aBoJsK1ojsyUPgWmjRjZ2yhcYDsD-_1kC9HYPRapLpDnHI4ycjlopaB0MhkwPS4H7mZB-uXjFn4yGja12eNZXFAA"
     },
     {
-      "title": "Recent Cyber Attacks 2026: Timeline of Confirmed Incidents",
-      "url": "https://www.stingrai.io/blog/recent-cyber-attacks-2026"
+      "title": "Malicious npm Packages: How to Monitor Your Exposure",
+      "url": "/go/v1/AQy6eUVtlXi3axs71AHtfajeVt_gjwCnCKHaOMSahLgq_SReYBKu95zMhbmR-LyrX_ht5cExRLQj_3bsb7abhtDa-tv3onYVTWO9Xmqkl5K_dejwf0SgPtFhb0yOfmEvKTlE1SewyHS0X4_B2bSe32bfNdkKG-BN1ZKvku-bj8KnByaXxOyg85_fsLN3-vOjE_6zKFxOB_WTqTkU77nhtriZCN-XaFJbshkgsj3rXw5RWqJg4SjlZrJEl6CLN9o0ZFKsP61NZAY"
     },
     {
-      "title": "Thousands of Node Developers Compromised by Malware in ...",
-      "url": "https://dailysecurityreview.com/security-spotlight/thousands-of-node-developers-compromised-by-malware-in-popular-npm-packages/"
+      "title": "New Supply Chain Attack Compromises Tens of Thousands of GitHub Repos - Infosecurity Magazine",
+      "url": "/go/v1/AWgEYpmTSGTPaxs71AEdlv65EqDF-GhWNE5hDA1rgMU81wVrLFRE6irE9lL8ETKu6riva4HYtKKNrjMTEH95R9QsRMHmrqrgGnQ_Vhh5y-FC1yMrf5czl7Pa9kctVWSXdQSoSaYkIeA1NB_ohMEMoCj6lB_D_6Tqym4i1FPtgq2fm6VSA9y3IqJUvhQTNVKoh1t1Cn_Io4Z7GRwERGqeitSrfd11wBJcjr-h05WAV_Rfz4Zpe9-zHNjFHwU"
     },
     {
-      "title": "What Is Compromised npm Package? Definition & Examples",
-      "url": "https://nhimg.org/glossary/compromised-npm-package/"
+      "title": "Hijacked GitHub Accounts Push \u201cwfx\u201d CI Secret Stealer to Thousands of Repositories | Endor Labs",
+      "url": "/go/v1/AWgEYpmTSGTPaxs71AEdlv65EqDF-GhWNE5hDA1rgTGsNIDr5YzWplB-1lUsEslSmQvfC-JjzbWAtlgJ8laA4Hc6Oar5KGT2FiJborWZxi6fPwRTj-eKmM7SzK4Z8LMV85_TlAFuBlpmWvkp9M2zmBGmQVyMAJG1vfIVdJQU8Hz2tTE4LdbcMkjh48GINyhjHul2Y0Bpwh-QSVoKPHnHMh0Wo9-wFIddmO86f4mTJ1AcN0EdGzKg49L0ntIK7nUttK0przVVVQvlP0j2TqsUqaNZAA"
     },
     {
-      "title": "IronWorm Rust Malware Hits 36 npm Packages in Supply Chain ...",
-      "url": "https://dailysecurityreview.com/cyber-security/ironworm-rust-malware-hits-36-npm-packages-in-supply-chain-attack/"
+      "title": "4,837 Hijacked GitHub Accounts Used to Steal CI Secrets Across 1,806+ Repos (2026)",
+      "url": "/go/v1/AWgEYpmTSGTPaxs71AEdlv65EqDF-GhWNE5hDA1rguezlari_OwP8ErC2oOaLxihvHGyqfU4vMPwYKtOy7v9cPdbCU-c_RO-FGZq5K1H5aBoVAyLJr_D05CP8dEh5ZPlXYmyOdY56et1-62RVxl6SO3OtBMgeEAxWfbEb03GTRgi5MuZ8JCDWcZB6jofQNdExRmNOYh6Yxeu09qgogBqbAagTuozfXmKc4dixiKzRBJwlRN8xsv4WifUMBlVPcBEBO_VuErxUhLD9-6-hosdwKOQ2JHTviRR1sy3gUZN4qJJ57N8Cg"
     },
     {
-      "title": "Microsoft\u2019s Agent Framework PyPI package compromised to steal ...",
-      "url": "https://www.bleepingcomputer.com/news/security/microsofts-agent-framework-pypi-package-compromised-to-steal-credentials/"
-    },
-    {
-      "title": "Microsoft\u2019s Agent Framework PyPI Package Hacked to Steal ...",
-      "url": "https://cybersecuritynews.com/microsofts-agent-framework-pypi-package/"
-    },
-    {
-      "title": "Attackers Compromise Microsoft's Agent Framework PyPI Package ...",
-      "url": "https://thehackernews.com/2026/11/attackers-compromise-microsofts-agent.html"
-    },
-    {
-      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to ...",
-      "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html"
-    },
-    {
-      "title": "GitHub Actions SHA Pinning Bypass: Trivy Supply Chain Attack ...",
-      "url": "https://securityarsenal.com/blog/github-actions-sha-pinning-bypass-trivy-supply-chain-attack-defense-guide"
+      "title": "HashiCorp GitHub Breach 2026: CI/CD Supply-Chain Attack Exposes Release-Signing Keys",
+      "url": "/go/v1/AWgEYpmTSGTPaxs71AEdlv65EqDF-GhWNE5hDA1rgx0M3yTalCkI_dJSxL3kIJj8VTalZba8N0spIe8vcwC3lson4nzzvBwXsT40ecPRsi2CtwKzs5BtnplEYiPVO55KuGwKhXX7MaTqGzM1LQjmsP9gNn4B5BWGyo-xl2yAYSu90P_hWUUl32HZ-M0TLKRsqAR-KhRt5esOmqcPk3NpBWR_NohS6BQ99naIaBcW2rxt7e9N1tmNpiLoqk96xdIVllh2JnNt9V5-LkUlZpcKfTEnbz7T1w5ttdo8Bw"
     }
   ]
 }
