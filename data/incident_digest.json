@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T00:22:42.419478+00:00",
+  "generated_at": "2026-12-12T23:01:08.180524+00:00",
   "model": "llama3.2:3b",
   "search_backend": "DuckDuckGo via duckduckgo-search (open source, no API key)",
-  "digest_markdown": "Here's a summary of the three sources:\n\n**Source 10: Chainguard**\n\nChainguard is a platform that provides a secure Python package registry, which blocks malicious packages and ensures that only trusted packages are available. It uses AI-powered vulnerability detection and remediation to protect against zero-day attacks. Chainguard also provides a range of features, including:\n\n* Malware and greyware scanning\n* Configurable cooldowns\n* Built-from-source packages\n* CVE backports for legacy dependencies\n* Zero-day protection on day zero\n* Built for teams where speed and security are non-negotiable\n\n**Source 11: Attackers Compromise Microsoft's Agent Framework PyPI Package**\n\nThreat actors have compromised Microsoft's Agent Framework PyPI package, publishing two malicious versions designed to steal cloud credentials and other sensitive information. The malicious versions, 1.26.1 and 1.26.2, were published on November 17, 2026, and are designed to run a credential stealer on every Python start. The attack is believed to have been carried out by hackers who obtained publishing access to the package.\n\n**Source 12: Microsoft\u2019s Agent Framework PyPI package compromised to steal ...**\n\nMicrosoft's Agent Framework PyPI package has been compromised, and two malicious versions have been published. The malicious versions are designed to steal cloud credentials and other sensitive information from users. The attack is believed to have been carried out by hackers who obtained publishing access to the package. The compromised package was discovered by security researchers, who have since quarantined the malicious versions on the PyPI repository.\n\nOverall, these sources highlight the importance of secure software development and the need for robust security measures to protect against zero-day attacks. Chainguard's platform provides a secure solution for Python package management, while Microsoft's Agent Framework PyPI package compromise serves as a reminder of the importance of vigilance in the face of emerging threats.",
+  "digest_markdown": "The article discusses the compromise of Microsoft's Agent Framework PyPI package, which was used to steal cloud credentials and other sensitive information from users. The attack was carried out by hackers who published two malicious versions of the package on PyPI, which were designed to run a credential stealer on every Python start.\n\nHere are the key points from the article:\n\n1. **Malicious package published on PyPI**: The hackers published two malicious versions of the Agent Framework package, 1.26.1 and 1.26.2, on PyPI, which were designed to steal cloud credentials and other sensitive information.\n2. **Credential stealer**: The malicious package contained a credential stealer that could run during normal Python startup, even if an application never imported Agent Framework.\n3. **Targeted Azure identities, GitHub credentials, and secrets**: The stealer targeted Azure identities, GitHub credentials, and secrets used in automated builds.\n4. **SHA pinning bypass**: The attack demonstrated that SHA pinning, which is a widely recommended security measure, is not enough to prevent supply chain attacks.\n5. **Trivy supply chain attack**: The attack was similar to the Trivy supply chain attack, which showed that SHA pinning is not a sufficient barrier on its own.\n6. **Downstream blast radius**: The attack has a significant downstream blast radius, as Trivy is embedded in container security pipelines, DevSecOps workflows, and CI/CD automation across regulated industries, government agencies, and enterprises of every size.\n\nThe article highlights the importance of security measures such as SHA pinning, but also shows that they are not enough to prevent all supply chain attacks. It emphasizes the need for organizations to verify their current posture and take action to defend against such attacks.\n\nIn the context of Chainguard, the article highlights the importance of using a secure and reliable package manager that can detect and prevent such attacks. Chainguard's solution provides a secure and reliable way to manage dependencies and prevent supply chain attacks, which is essential for organizations that rely on open-source software in their applications.",
   "sources": [
     {
       "title": "Worldwide software supply chain attacks tracker (updated daily)",
@@ -17,40 +17,40 @@
       "url": "https://www.databricks.com/blog/what-5400-malicious-npm-packages-reveal-about-software-supply-chain-risk-2026"
     },
     {
-      "title": "Recent Cyber Attacks 2026: Timeline of Confirmed Incidents",
-      "url": "https://www.stingrai.io/blog/recent-cyber-attacks-2026"
+      "title": "Introducing AWS Continuum for software supply chain (Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/"
     },
     {
-      "title": "Combat Malware Threats - Recover Quickly from Attacks",
-      "url": "https://www.bing.com/aclick?ld=e8vK0n7fBUfbUeKmoUmg6sETVUCUzkxJAo2Vfq479kGMJynS7eovX2nMCzhlq-OgCeop5qHrl_npwkL_xTwi75zzkn1YO3MU291D1RNwAjVYvgHpM_ISg6Ft8ZGOL1ecit7ZdalZYEff5olPTZYxCk1sAE_bg6D1prQfj61KWtxWNWSlx6kU0peGKqAFqiBeqGJRTT7A&u=aHR0cHMlM2ElMmYlMmZhZC5kb3VibGVjbGljay5uZXQlMmZzZWFyY2hhZHMlMmZsaW5rJTJmY2xpY2slM2ZsaWQlM2Q0MzcwMDA4Mjg5NTc3MTkwOSUyNmRzX3Nfa3dnaWQlM2Q1ODcwMDAwODk3NTY5MzM4MSUyNmRzX2FfY2lkJTNkNDA1NTA3ODI5JTI2ZHNfYV9jYWlkJTNkMjMyNDQzNTU4NjElMjZkc19hX2FnaWQlM2QxODYxNDkwMjA3MzclMjZkc19hX2xpZCUzZGt3ZC0zMjk4NTIwNTA5NTQlMjYlMjZkc19lX2FkaWQlM2Q4MTU3MDE1NzA3NzYzMiUyNmRzX2VfdGFyZ2V0X2lkJTNka3dkLTgxNTcwNDAwOTUyNDc5JTNhbG9jLTE5MCUyNiUyNmRzX2VfbmV0d29yayUzZG8lMjZkc191cmxfdiUzZDIlMjZkc19kZXN0X3VybCUzZGh0dHBzJTNhJTJmJTJmd3d3LmlibS5jb20lMmZzb2x1dGlvbnMlMmZyYW5zb213YXJlJTNmdXRtX2NvbnRlbnQlM2RTUkNXVyUyNnAxJTNkU2VhcmNoJTI2cDQlM2QzMjk4NTIwNTA5NTQlMjZwNSUzZHAlMjZwOSUzZDE4NjE0OTAyMDczNyUyNmdjbGlkJTNkMDY2MTE0MjA1ZmRhMWMwMDhkOWQ3ZjNjY2M5MmZiYzAlMjZnY2xzcmMlM2QzcC5kcyUyNiUyNm1zY2xraWQlM2QwNjYxMTQyMDVmZGExYzAwOGQ5ZDdmM2NjYzkyZmJjMA&rlid=066114205fda1c008d9d7f3ccc92fbc0"
+      "title": "Thousands of Node Developers Compromised by Malware in ...",
+      "url": "https://dailysecurityreview.com/security-spotlight/thousands-of-node-developers-compromised-by-malware-in-popular-npm-packages/"
     },
     {
-      "title": "Malware Endpoint Security - Managed Security Service",
-      "url": "https://www.bing.com/aclick?ld=e8kQKZbPxfgWVK4f6VwgXpxzVUCUxH83RJAcMOht8zQcExbyq6gGOL-vTy0fn3Hhh2pN6d9NhYdvJL49GGm43mqcv8VPPMVPze_Vyi25-XUu3-bKJBM-3rHm1jNg94C2LCp-aVfG3y3GO08pFDqIQwnbKkXrqtISBKmPGef9K3xztb_HPsH6ejpBxMgDUFsESF33rsgw&u=aHR0cHMlM2ElMmYlMmZ3d3cuaHVudHJlc3MuY29tJTJmZWRyLWZyZWUtdHJpYWwlM2Z1dG1fc291cmNlJTNkYmluZyUyNnV0bV9tZWRpdW0lM2RjcGMlMjZ1dG1fY2FtcGFpZ24lM2RCaW5nLUJvRnUtTkEtU2VhcmNoLU5vbkJyYW5kLVBNLUVORy1Db3JlLUVEUiUyNnV0bV90ZXJtJTNkdGhyZWF0JTI1MjBkZXRlY3Rpb24lMjUyMGFuZCUyNTIwcmVtZWRpYXRpb24lMjZjYW1wYWlnbmlkJTNkNTY3OTQ2NzIzJTI2YWRncm91cGlkJTNkMTE3NDI4MDE3MDI1Nzc3OCUyNmFkaWQlM2Q3MzM5Mjc2NjQ2OTcyOSUyNmhzYV9hY2MlM2RmMTA3OXdjYiUyNmhzYV9jYW0lM2Q1Njc5NDY3MjMlMjZoc2FfZ3JwJTNkMTE3NDI4MDE3MDI1Nzc3OCUyNmhzYV9hZCUzZDczMzkyNzY2NDY5NzI5JTI2aHNhX2t3JTNkdGhyZWF0JTI1MjBkZXRlY3Rpb24lMjUyMGFuZCUyNTIwcmVtZWRpYXRpb24lMjZoc2FfbXQlM2RwJTI2aHNhX25ldCUzZEJpbmdBZHMlMjZoc2Ffc3JjJTNkbyUyNmhzYV90Z3QlM2Rrd2QtNzMzOTI5NzEzODQ4ODUlM2Fsb2MtMTkwJTI2aHNhX3ZlciUzZDMlMjZobnQlM2R1dXZic3V4dnljNWQlMjZtc2Nsa2lkJTNkNDNjOTA1MmUwMzAwMWY5NmVlZjg2ZTMyOTA0OGIzNzU&rlid=43c9052e03001f96eef86e329048b375"
+      "title": "Hundreds of NPM Packages Compromised in Self-Replicating ...",
+      "url": "https://dailysecurityreview.com/cyber-security/hundreds-of-npm-packages-compromised-in-self-replicating-supply-chain-attack/"
     },
     {
-      "title": "Malware Scanner & Removal - Updated 5 Minutes Ago",
-      "url": "https://www.bing.com/aclick?ld=e8ZL6Pc4EpHqWjvcwni3_9WjVUCUy4rYN0VaTkCxtXMxfvpia92fpLSI8BNo_NDDhVhWwWNha9VC-b-kY9qIdQX77v8rIg53d3bdYfp0H6edgddsO9noORtLltOVtDxyjZif7VJuTi0b4n0SgiK5U9BHz7WDeWFWZdietM9qqbYiqbWFMEWF1x0YdKho18Kke5lDE9vw&u=aHR0cHMlM2ElMmYlMmZ3d3cuYW50aXZpcnVzbGlzdC5jb20lMmZiZXN0LW1hbHdhcmUtcHJvdGVjdGlvbiUyZiUzZmxwJTNkZGVmYXVsdCUyNnV0bV9zb3VyY2UlM2RtaWNyb3NvZnQlMjZ1dG1fbWVkaXVtJTNkY3BjJTI2c2d2X21lZGl1bSUzZHNlYXJjaCUyNnV0bV9jYW1wYWlnbiUzZDY4ODcxMTg2NiUyNnV0bV9jb250ZW50JTNkMTI3NTQzNTE0NjA5MDM2NiUyNnV0bV90ZXJtJTNkbWFsd2FyZSUyNTIwcmVtb3ZlJTI2Y2lkJTNkNzk3MTQ4MTg4MTIwNzYlMjZwbCUzZCUyNmZlZWRpdGVtaWQlM2QlMjZ0YXJnZXRpZCUzZGt3ZC03OTcxNTIwNDM5NzY5NiUzYWxvYy0xOTAlMjZtdCUzZHAlMjZuZXR3b3JrJTNkbyUyNmRldmljZSUzZGMlMjZhZHBvcyUzZCUyNnAxJTNkJTI2cDIlM2QlMjZnZW9pZCUzZDQzNDY2JTI2c2d2X21zY2xraWQlM2Q5ZmMwNjVkM2MwYTgxMzM0MTg5NTBlY2Y1M2UwYjgxYiUyNm1zY2xraWQlM2Q5ZmMwNjVkM2MwYTgxMzM0MTg5NTBlY2Y1M2UwYjgxYg&rlid=9fc065d3c0a8133418950ecf53e0b81b"
-    },
-    {
-      "title": "Free Virus & Malware Scan - Free Virus Check And Removal",
-      "url": "https://www.bing.com/aclick?ld=e8aZhMfptLF_B01Kd1KaS73DVUCUyWTtZiaumMr5Hdk1IMS7thZOmVzSdnHoXWLq6LF4NzED26mX-jk9AWB8fCmRCxNjKM-5tnfzcNUud9n5YlWeh4ZdFq909cUTaBONXBSOhPUSmBl-A-Mz8OduNjs3s6RxsNn5hvrqBGvavunofsBgm1wrR8OFnsyMcjEvGyVRj6VA&u=aHR0cHMlM2ElMmYlMmZyZHQubWFja2VlcGVyLmNvbSUyZjYzMzVkMDA4NzE0OTBkMDAwMWI0MDkzMiUzZnN1YjElM2Q3OTIzMzc0ODkwMjYzNSUyNnN1YjIlM2Q1MDYwMDA0NTglMjZzdWIzJTNkYyUyNnN1YjQlM2QxMjY3NzM3ODQ0MjgyNzQzJTI2c3ViNSUzZHAlMjZ1dG1fY2FtcGFpZ24lM2RyX2Jpbmdfc2VjdXJpdHlfdXMlMjZzdWI3JTNkJTI2c3ViOCUzZG5wbSUyNTIwcGFja2FnZSUyNTIwY29tcHJvbWlzZWQlMjUyMG1hbHdhcmUlMjZzdWI5JTNka3dkLTc5MjM0MTE5NjgzOTg2JTNhbG9jLTE5MCUyNnN1YjEwJTNkeW91ciUyNTIwbWFjJTI1MjBpcyUyNTIwaW5mZWN0ZWQlMjZ1dG1fc291cmNlJTNkYmluZyUyNnV0bV9tZWRpdW0lM2RjcGMlMjZyZWZfaWQlM2Q4YTU2NDc0OThhOTcxZmEwMjk0MzJjNTUxOWRmYjZiMyUyNm1zY2xraWQlM2Q4YTU2NDc0OThhOTcxZmEwMjk0MzJjNTUxOWRmYjZiMw&rlid=8a5647498a971fa029432c5519dfb6b3"
-    },
-    {
-      "title": "PyPI Vulnerability Fixes - Python Package Security",
-      "url": "https://www.bing.com/aclick?ld=e8Wd4ft5pJPMzKOTP9b-o8IjVUCUy1CGX1V848haLJvybH8Q4UKz6aOFGBUyyKif-bG2lTDh6EZELSlUvl4Ot5HLhgiRoqNaeXD0qzj0yDc03m2zU0tlEJ2nkPzjgSi7Gy4CTjpZbRUPF2DF50VvYMy1gVUTiuGEFn0aEdCG14rRm0damRpjFR5IJ9WfmQMi8zDpQNeA&u=aHR0cHMlM2ElMmYlMmZhZC5kb3VibGVjbGljay5uZXQlMmZzZWFyY2hhZHMlMmZsaW5rJTJmY2xpY2slM2ZsaWQlM2Q0MzcwMDA4NDM0MTU4MDkzNCUyNmRzX3Nfa3dnaWQlM2Q1ODcwMDAwOTEyNjA4MjEyMSUyNmRzX2FfY2lkJTNkNDA1NTA3ODI5JTI2ZHNfYV9jYWlkJTNkMjQyMTQ3NzMyODclMjZkc19hX2FnaWQlM2QyMDA4ODkxODM5NzglMjZkc19hX2xpZCUzZGt3ZC0yNDgwNTgyNjA1ODczJTI2JTI2ZHNfZV9hZGlkJTNkODEwMjA0MTEwMTQ2MjglMjZkc19lX3RhcmdldF9pZCUzZGt3ZC04MTAyMDY4ODgwNjc4MSUzYWxvYy0xOTAlMjYlMjZkc19lX25ldHdvcmslM2RvJTI2ZHNfdXJsX3YlM2QyJTI2ZHNfZGVzdF91cmwlM2RodHRwcyUzYSUyZiUyZnd3dy5pYm0uY29tJTJmcHJvZHVjdHMlMmZsaWdodHdlbGwlM2Z1dG1fY29udGVudCUzZFNSQ1dXJTI2cDElM2RTZWFyY2glMjZwNCUzZDI0ODA1ODI2MDU4NzMlMjZwNSUzZHAlMjZwOSUzZDIwMDg4OTE4Mzk3OCUyNmdjbGlkJTNkNTY1MmQ3NmRiY2FhMTZmNmQ5YmFiYzcxMmZmOGMyZTMlMjZnY2xzcmMlM2QzcC5kcyUyNiUyNm1zY2xraWQlM2Q1NjUyZDc2ZGJjYWExNmY2ZDliYWJjNzEyZmY4YzJlMw&rlid=5652d76dbcaa16f6d9babc712ff8c2e3"
+      "title": "What Is Compromised npm Package? Definition & Examples",
+      "url": "https://nhimg.org/glossary/compromised-npm-package/"
     },
     {
       "title": "Secure PyPI Packages - Block Malicious PyPI Packages",
-      "url": "https://www.bing.com/aclick?ld=e8hG2aUvZRxgDJvPuk-5MWWTVUCUxnPNlWNbrOu5ENALRXmc7WcfAW7o3RNw0WMnwdYCPHL9wsjHD0xROxf_f9b7wthajrI53e9_PnlJsHji0Ecf4-86omM6iY6qoDunwrSMf2OrYt8KQImXassyExd2Tkvm-n_nPgtohzBLsd1tS11Zyi3YBtytpeRK0QKY738Mov7A&u=aHR0cHMlM2ElMmYlMmZ3d3cuY2hhaW5ndWFyZC5kZXYlMmZwcm9kdWN0cyUyZmxpYnJhcmllcyUyZnB5dGhvbiUzZnV0bV9hZCUzZDczNjY3NjU2Mjk4MzQ4JTI2bXNjbGtpZCUzZGZjNmU0YzA3M2Y5ZDE4Yjk1ZGM5MjcxYmFjY2YzYWY5JTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkYmdfc19hbWVyX2FjcV9nZW5lcmljX2JvZiUyNnV0bV90ZXJtJTNkbWFsaWNpb3VzJTI1MjBweXBpJTI1MjBwYWNrYWdlcyUyNnV0bV9jb250ZW50JTNkbGlicmFyaWVzX3B5cGk&rlid=fc6e4c073f9d18b95dc9271baccf3af9"
+      "url": "https://www.bing.com/aclick?ld=e88p21Nl90PndPrHyXvfRs6jVUCUye7o-EXZntKzheKrPD5yUCy6xN5hww1Vs1CVDV4STft3spt5-ZmbHfT2hVZI-KnUZx4kW4WJC0T1BRNaTPHeLGphOEr3FhuhGgT9ePp0_W4enOFNGvxwjrOCdmk7JcQym7Xef9EAvoZUj4gZiIV_ryvBY1yTyb3Y0v01sMjgMBiw&u=aHR0cHMlM2ElMmYlMmZ3d3cuY2hhaW5ndWFyZC5kZXYlMmZwcm9kdWN0cyUyZmxpYnJhcmllcyUyZnB5dGhvbiUzZnV0bV9hZCUzZDczNjY3NjU2Mjk4MzQ4JTI2bXNjbGtpZCUzZDEzNjYxNWMyNmY4YTFjOWZhNTZjN2VkZmJlNTA1N2RkJTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkYmdfc19hbWVyX2FjcV9nZW5lcmljX2JvZiUyNnV0bV90ZXJtJTNkbWFsaWNpb3VzJTI1MjBweXBpJTI1MjBwYWNrYWdlcyUyNnV0bV9jb250ZW50JTNkbGlicmFyaWVzX3B5cGk&rlid=136615c26f8a1c9fa56c7edfbe5057dd"
     },
     {
       "title": "Attackers Compromise Microsoft's Agent Framework PyPI Package ...",
       "url": "https://thehackernews.com/2026/11/attackers-compromise-microsofts-agent.html"
     },
     {
+      "title": "Microsoft\u2019s Agent Framework PyPI Package Hacked to Steal ...",
+      "url": "https://cybersecuritynews.com/microsofts-agent-framework-pypi-package/"
+    },
+    {
       "title": "Microsoft\u2019s Agent Framework PyPI package compromised to steal ...",
       "url": "https://www.bleepingcomputer.com/news/security/microsofts-agent-framework-pypi-package-compromised-to-steal-credentials/"
+    },
+    {
+      "title": "GitHub Actions SHA Pinning Bypass: Trivy Supply Chain Attack ...",
+      "url": "https://securityarsenal.com/blog/github-actions-sha-pinning-bypass-trivy-supply-chain-attack-defense-guide"
     }
   ]
 }
