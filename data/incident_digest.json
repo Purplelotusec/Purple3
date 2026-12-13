@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-12T23:01:08.180524+00:00",
+  "generated_at": "2026-12-13T22:47:15.617725+00:00",
   "model": "llama3.2:3b",
   "search_backend": "DuckDuckGo via duckduckgo-search (open source, no API key)",
-  "digest_markdown": "The article discusses the compromise of Microsoft's Agent Framework PyPI package, which was used to steal cloud credentials and other sensitive information from users. The attack was carried out by hackers who published two malicious versions of the package on PyPI, which were designed to run a credential stealer on every Python start.\n\nHere are the key points from the article:\n\n1. **Malicious package published on PyPI**: The hackers published two malicious versions of the Agent Framework package, 1.26.1 and 1.26.2, on PyPI, which were designed to steal cloud credentials and other sensitive information.\n2. **Credential stealer**: The malicious package contained a credential stealer that could run during normal Python startup, even if an application never imported Agent Framework.\n3. **Targeted Azure identities, GitHub credentials, and secrets**: The stealer targeted Azure identities, GitHub credentials, and secrets used in automated builds.\n4. **SHA pinning bypass**: The attack demonstrated that SHA pinning, which is a widely recommended security measure, is not enough to prevent supply chain attacks.\n5. **Trivy supply chain attack**: The attack was similar to the Trivy supply chain attack, which showed that SHA pinning is not a sufficient barrier on its own.\n6. **Downstream blast radius**: The attack has a significant downstream blast radius, as Trivy is embedded in container security pipelines, DevSecOps workflows, and CI/CD automation across regulated industries, government agencies, and enterprises of every size.\n\nThe article highlights the importance of security measures such as SHA pinning, but also shows that they are not enough to prevent all supply chain attacks. It emphasizes the need for organizations to verify their current posture and take action to defend against such attacks.\n\nIn the context of Chainguard, the article highlights the importance of using a secure and reliable package manager that can detect and prevent such attacks. Chainguard's solution provides a secure and reliable way to manage dependencies and prevent supply chain attacks, which is essential for organizations that rely on open-source software in their applications.",
+  "digest_markdown": "* [1] Over 3,500 malicious GitHub repos expose blind spots in supply chain defenses, with attackers manipulating GitHub's popularity metrics to lure users into downloading credential-stealing malware. [1]\n* [2] Sonatype logged more than 454,600 new malicious packages in 2025, highlighting the scale of the issue. [2]\n* [3] Attackers used Microsoft's agent-framework package to publish a credential stealer, which ran on every Python start, even if the package was not explicitly imported. [9]\n* [4] The malicious package was published on PyPI, with versions 1.26.1 and 1.26.2 containing a credential stealer that targeted Azure identities, GitHub credentials, and secrets used in automated builds. [9]\n* [5] The attack was attributed to a compromised client certificate and private key for Microsoft ESRP, with the attacker using an open-source AI penetration-testing framework called Cairn. [12]",
   "sources": [
     {
-      "title": "Worldwide software supply chain attacks tracker (updated daily)",
-      "url": "https://www.comparitech.com/software-supply-chain-attacks/"
+      "title": "Over 3,500 malicious GitHub repos expose blind spots in supply chain defenses | InfoWorld",
+      "url": "/go/v1/AbAgczBUsVNjax8fsAG3t4O_bOw876GSCE1f71dRhqapru3-rrtbawe68X5kVrG14mrbngZvs-9HwzqE1iXrE6XpaX7V2QDYI7vd6VNx3p9ED48m_x58G2IfzspRpbI5EwRPqjH-TANNHOy8oDPf7qXdQ8h97gqAazs0oxTC_onvclT2DQJ3FXapyEcMEZwAnSbNvah1fe6Ptk-cbs6KxaYPhYi6uOUm-0A2xEWyIrz62sxlelp2hWSkFs7sD2Kf3CAbOLAlwNqEii2LaWdmWjOou0tIPzIGPeZmorjAuq8gL3Q3jnyM4recUDrpbEgP"
     },
     {
-      "title": "Supply Chain Attack Examples: 2026 Incidents and Lessons ...",
-      "url": "https://panorays.com/blog/supply-chain-attack-examples/"
+      "title": "Supply Chain Attacks: How They Work, Real Examples and Defenses",
+      "url": "/go/v1/AbAgczBUsVNjax8fsAG3t4O_bOw876GSCE1f71dRiSfc1CYpIGuMPk-cmWINo1BZNMoaF1grqIxg3QQDWO8l-dAb4SpLfsT54DqmnooattQB8B0IbKnW5JDI_WHOw81jmTDBjMDpqYbTnqf5tpromay_vgxgu-Oqtj8MSgALxnzBvGpsfi1aNWe4zX1wfOSuWhI0ujwrQ1V6TgbjoecAavQH"
     },
     {
-      "title": "What 5,400 Malicious npm Packages Reveal about Software ...",
-      "url": "https://www.databricks.com/blog/what-5400-malicious-npm-packages-reveal-about-software-supply-chain-risk-2026"
+      "title": "Software supply chain attack: how to protect yourself - Skyone",
+      "url": "/go/v1/AbAgczBUsVNjax8fsAG3t4O_bOw876GSCE1f71dRixy-Z9ptmWntLPAukaqmlxlUefWEitrSEaQP1ACQ3iq_Vv1AOrGHBT_HACIXxGUH7F0HpCHGmPsXxcYD1_OGRZS3TjVtjKV6B8JyHxv0D5z6YZcvi59MDkL2f1dcQw5Dc7h7VeG4ym4pI2tczh-0tskFhmjDKkZMR0xfhxZv5HDSrdKiHKuHNAwoyYsnlsnL6FxOEe7xZCu3d93U35Td-3sdrthRiyee98vbA30FwLGAHw37N1hYvH5L3eAJ"
     },
     {
-      "title": "Introducing AWS Continuum for software supply chain (Preview)",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/"
+      "title": "Attacker Used 4,837 Hijacked GitHub Accounts to Run a CI Secret Stealer in 1,806+ Repositories",
+      "url": "/go/v1/AbAgczBUsVNjax8fsAG3t4O_bOw876GSCE1f71dRjRzG7habWxJzT6Z3V4UzEKUuSrlLhUpTRFeNZGxmZyon-rh1LafyYgfIk4h4AwqfN0-g6DyLCy6VjDv2UVPPXLmkWNH24B_Q5rlvw6xRb0NepxxxQ7X9SyoLIP5Gq4W9V_9PpUxWqYGoutdpKqWXI32W6jzbfVfWS4IuktnR1lRdYxrTYeIjydF4RQZ4a2NdH1mDEmWcsnio-9VmbBvHDA"
     },
     {
-      "title": "Thousands of Node Developers Compromised by Malware in ...",
-      "url": "https://dailysecurityreview.com/security-spotlight/thousands-of-node-developers-compromised-by-malware-in-popular-npm-packages/"
+      "title": "What 5,400 Malicious npm Packages Reveal about Software Supply Chain Risk in 2026 | Databricks Blog",
+      "url": "/go/v1/AcsDNwv1i6VIax8fsAH_ZM6DgPZtRcjFKh8K3si8gGipa1BsviPZFK4PBNS73SRqqXQjDHtfYWzi0ypKTJtT2BA7wexkG0BkFxqYI0dG19J-Sj5VAlYYgjVy80Pc8QzYZXPnhB76akwRcLAtc5iqg2qtBJFJZTyVJYeqNgn5OYvWvZvx0UVFOkL__l4fWuZkZYdnZ3uHu1-fixORBDI7bRtoDEscD17ylLHisGe_J7Qr0GvTGQc_S1TTHmTtSeSQAZlcirUq7qVD8VVUCr91aTTiSBBg3X1LbUb4QpsEpQ4"
     },
     {
-      "title": "Hundreds of NPM Packages Compromised in Self-Replicating ...",
-      "url": "https://dailysecurityreview.com/cyber-security/hundreds-of-npm-packages-compromised-in-self-replicating-supply-chain-attack/"
+      "title": "npm Malware | Latest Attacks & How to Stay Safe",
+      "url": "/go/v1/AcsDNwv1i6VIax8fsAH_ZM6DgPZtRcjFKh8K3si8gQa_lRRtdaznyqKZuVtmFP01-8gzQgHuPwx0dTZS_Wc4-IsxY40ShUNSI2ckcAjY4eGVVGCw2mmomLFvBTmBdjv43E2czfokBUq3vyCTf51mhYR2-SCE3j_it6l_kdCtaVW74Bm3RDcEHyZfYZKO5_LxcK-e4PgJ"
     },
     {
-      "title": "What Is Compromised npm Package? Definition & Examples",
-      "url": "https://nhimg.org/glossary/compromised-npm-package/"
+      "title": "npm Malware Today: New Malicious Packages and How to Check",
+      "url": "/go/v1/AcsDNwv1i6VIax8fsAH_ZM6DgPZtRcjFKh8K3si8gpMm4YriubNtIdFHkZjTW9yLi49_Y_wTHunDZHl0h5NDHG8kZv2I22pJVYVB37rkDa5vX1iDGpJaftVYubu5nQccw3FEKqS7xyV9fw-m4HRY8-Qr7lRJ-amSTuBAWA2OX9VKDahlst3vMhRl3UlasLF17kEgxAfFgG7Ki8nH-21JmyG4H4omgLdZw5nZhUC8aQeKF3epadYTwECW3aSPtjkW5CKUidIA6PnUGO_IJ64EAw"
     },
     {
-      "title": "Secure PyPI Packages - Block Malicious PyPI Packages",
-      "url": "https://www.bing.com/aclick?ld=e88p21Nl90PndPrHyXvfRs6jVUCUye7o-EXZntKzheKrPD5yUCy6xN5hww1Vs1CVDV4STft3spt5-ZmbHfT2hVZI-KnUZx4kW4WJC0T1BRNaTPHeLGphOEr3FhuhGgT9ePp0_W4enOFNGvxwjrOCdmk7JcQym7Xef9EAvoZUj4gZiIV_ryvBY1yTyb3Y0v01sMjgMBiw&u=aHR0cHMlM2ElMmYlMmZ3d3cuY2hhaW5ndWFyZC5kZXYlMmZwcm9kdWN0cyUyZmxpYnJhcmllcyUyZnB5dGhvbiUzZnV0bV9hZCUzZDczNjY3NjU2Mjk4MzQ4JTI2bXNjbGtpZCUzZDEzNjYxNWMyNmY4YTFjOWZhNTZjN2VkZmJlNTA1N2RkJTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkYmdfc19hbWVyX2FjcV9nZW5lcmljX2JvZiUyNnV0bV90ZXJtJTNkbWFsaWNpb3VzJTI1MjBweXBpJTI1MjBwYWNrYWdlcyUyNnV0bV9jb250ZW50JTNkbGlicmFyaWVzX3B5cGk&rlid=136615c26f8a1c9fa56c7edfbe5057dd"
+      "title": "Malicious npm Packages: How to Monitor Your Exposure",
+      "url": "/go/v1/AcsDNwv1i6VIax8fsAH_ZM6DgPZtRcjFKh8K3si8g8tqN7oqvTmsXaQwb79MYsydH4ETxZ0i81t409I9po1o5tsdPlhEHhvf51QsBNC9j6pNVkIYYUdAOrj_VWjVg1Muo0k0TzbA0vuTPv1pgeoeq1rHe2PeG4MhW8l6uxmyY_mYfHF5Tp3smjo3XvrWmRaS72BSf_HtzVKQBWr8vOmlgiLWy7XyTgKwk65kGcotUkJAy9Tc3h4NBTMuLcaxzg_DPuuxAX-MTgk"
     },
     {
       "title": "Attackers Compromise Microsoft's Agent Framework PyPI Package ...",
@@ -49,8 +49,8 @@
       "url": "https://www.bleepingcomputer.com/news/security/microsofts-agent-framework-pypi-package-compromised-to-steal-credentials/"
     },
     {
-      "title": "GitHub Actions SHA Pinning Bypass: Trivy Supply Chain Attack ...",
-      "url": "https://securityarsenal.com/blog/github-actions-sha-pinning-bypass-trivy-supply-chain-attack-defense-guide"
+      "title": "Microsoft agent-framework Compromised: Credential Stealer ...",
+      "url": "https://www.wiz.io/blog/malicious-version-of-microsofts-agent-framework-published-to-pypi"
     }
   ]
 }
