@@ -1,56 +1,56 @@
 {
-  "generated_at": "2026-12-15T03:25:47.390416+00:00",
+  "generated_at": "2026-12-16T02:55:14.917948+00:00",
   "model": "llama3.2:3b",
   "search_backend": "DuckDuckGo via duckduckgo-search (open source, no API key)",
-  "digest_markdown": "\u2022 Over 3,500 malicious GitHub repositories were found to expose blind spots in supply chain defenses [1].\n\u2022 Sonatype logged more than 454,600 new malicious packages in 2025, showing the same trend at a larger scale [2].\n\u2022 Attackers used employee authentication tokens to access the company's development environment on GitHub, copying and altering source code [3].\n\u2022 Approximately 1% of well-maintained open-source packages contain exploitable workflow vulnerabilities [4].\n\u2022 46% of malicious npm packages declared no lifecycle script, and 89% of malicious package downloads were from attacker-created malware packages [5][6].",
+  "digest_markdown": "The article discusses recent software supply chain attacks that compromised popular Python packages, including Microsoft's Agent Framework and Bex, a self-hosted deployment platform. These attacks demonstrate the vulnerability of open-source software to malicious modifications and the importance of secure software development practices.\n\n**Key Takeaways:**\n\n1. **Malicious package updates**: Attackers compromised Microsoft's Agent Framework package, publishing malicious versions that installed credential-stealing hooks on every Python start.\n2. **Supply chain attack**: Researchers identified a software supply chain attack targeting the \"bex-co/bex\" repository, which exfiltrated secrets through GitHub Actions build logs.\n3. **Importance of secure software development**: These attacks highlight the need for secure software development practices, such as code reviews, secure coding guidelines, and vulnerability testing.\n4. **Use of Chainguard**: Chainguard, a platform that provides secure software development and deployment, can help protect against these types of attacks by scanning packages for malware and vulnerabilities.\n\n**Recommendations:**\n\n1. **Use secure package managers**: Consider using secure package managers, such as Chainguard, to scan packages for malware and vulnerabilities.\n2. **Implement code reviews**: Regularly review code changes to detect potential security vulnerabilities.\n3. **Use secure coding practices**: Follow secure coding practices, such as secure coding guidelines and vulnerability testing, to reduce the risk of security breaches.\n4. **Stay up-to-date with security patches**: Regularly update packages and dependencies to ensure you have the latest security patches.\n\nBy following these recommendations, developers can reduce the risk of software supply chain attacks and ensure the security of their applications.",
   "sources": [
     {
-      "title": "Over 3,500 malicious GitHub repos expose blind spots in supply chain defenses | InfoWorld",
-      "url": "/go/v1/Ae6_HE_eYspzayCy0AF2VLuL_wLvvUFE8IyaV0EFhAZp6N6H0cshqLvtNkzJ65TrH21M4Whurj3Yns3QFlio5rzRN18NGMlqOb4ZMstB4IeOUDC1M1-Wd0f0RvEIStCo295YZnkr6VM_hTzUFBK8mGvYFd2hS6CM11q4A34HXy_qbIn_ONLCHKjLtEKONh4fQHVv1O-clZfmJDWNWl5ylWa62qn8SymCP7u6CJAFY1D7YMAo8TnwKoNcH-xHXY9CDOKSkV9t6ZiFw-ZcJIDEe8FBGmX-G6W2eea52R0S2lq07MwFQfoT-S6v5DT0kxsC"
+      "title": "Worldwide software supply chain attacks tracker (updated daily)",
+      "url": "https://www.comparitech.com/software-supply-chain-attacks/"
     },
     {
-      "title": "Supply Chain Attacks: How They Work, Real Examples and Defenses",
-      "url": "/go/v1/Ae6_HE_eYspzayCy0AF2VLuL_wLvvUFE8IyaV0EFiE7F27UkVWh0fV-OBh4Y72ijKl-E4McOjSGpTxQns6bAqKnxWW26Tb_34-CTr_mEE-alYVdNdDXIv0LP8bWND3vHrslGabkNJymTpfMw1KlSqPsSSFViKoBCy0V4fW2x4SgS8UAvl38or7dLgvsk8yRsjsv1M-wVOIgstTlMT07k2tkF"
+      "title": "Supply Chain Attack Examples: 2026 Incidents and Lessons ...",
+      "url": "https://panorays.com/blog/supply-chain-attack-examples/"
     },
     {
-      "title": "Software supply chain attack: how to protect yourself - Skyone",
-      "url": "/go/v1/Ae6_HE_eYspzayCy0AF2VLuL_wLvvUFE8IyaV0EFimN3DgHUnjRFavkeJ6BiwGzZyRbXzLgHsUsoAx4430E0Evgtt_7sEIqG6FU4FHJHVQpb0Nau3WyKclVXZwSHIxMcHOfi8XoGmjnLl6obdPuTiCkmkET47gbo4nR0nnLnfkwvMpW7wtGnYbPdERRHm4KEFQEV0j0qK8HpG56EbyF_W7WRyAAKeG-wNgDTxKwg29knpWAhnsfQdFxGeIddLp7QZftV4oMs5cP6hGXv6uO8D1KLXz43f1WtfpEF"
+      "title": "Agentic offensive framework used in software supply chain ...",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
     },
     {
-      "title": "Cyberattacks continue to target developer workflows despite security updates | SC Media",
-      "url": "/go/v1/Ae6_HE_eYspzayCy0AF2VLuL_wLvvUFE8IyaV0EFjjLtL-c7dYsBkmm6ULnCloY3lwzOYTUM8pikq4AelXnVjlNIpdkY77148iF6ugtS_qv80i-z8TkkZyt3TdTMLwjHCKyr0RELU1UgqGPim3DhzyLqr4j-v4TKjBvoq_bqv9rEAcsupHZNYV8WSo2URvQD90u6ORvPKpXHrv9-_bZouYN5MwMptC6p55ZHD1U2Awng-0f1gw4rhigR11obI5vBWcaebMjB8x9CU86R8gdwBrzr6KIUZ_6HfmVIbQw"
+      "title": "What 5,400 Malicious npm Packages Reveal about Software ...",
+      "url": "https://www.databricks.com/blog/what-5400-malicious-npm-packages-reveal-about-software-supply-chain-risk-2026"
     },
     {
-      "title": "What 5,400 Malicious npm Packages Reveal about Software Supply Chain Risk in 2026 | Databricks Blog",
-      "url": "/go/v1/AQYVo97HJwovayCy0AE2qYBptXkGjdffztumF-eDgHvFbtPdb_FPjsQayMxtMm2y4I0VGHWEne3-2BeExUY5ljRCtK7vYR4OcTjSyFv0uSp8AEke1B00Vrbey8XI_ZCwfYHaF-CgnvxZg3azhcd4GcKlyUiYZDYFp54AjlwGV28qigabKPut_xYUPwYeDRtHpMINBGpS646F8dFg4044gvrDJclS4iX6w6ul1DdifEioFlgevrN_PhMz-9APipUA0FN4MIf9OGtQvyGC_mT7iL3cF7B5W1h_S_c3qBaWzg8"
+      "title": "Thousands of Node Developers Compromised by Malware in ...",
+      "url": "https://dailysecurityreview.com/security-spotlight/thousands-of-node-developers-compromised-by-malware-in-popular-npm-packages/"
     },
     {
-      "title": "npm Malware | Latest Attacks & How to Stay Safe",
-      "url": "/go/v1/AQYVo97HJwovayCy0AE2qYBptXkGjdffztumF-eDgQJmHlw5mGuiv5lXTq5a2aMY9s6sKjq-2ucdR46fpc5m_JhMZOwAo9-Ja5fExSwAE5f4iplbB-2twrSVaDVG-MxzLr-fO1CqCCATDXyGi6IkfIZHlx7s3jasFr5GjAe2nEPb66Eb9qBUv2Tx6vQfprFs458tN-sG"
+      "title": "Hundreds of NPM Packages Compromised in Self-Replicating ...",
+      "url": "https://dailysecurityreview.com/cyber-security/hundreds-of-npm-packages-compromised-in-self-replicating-supply-chain-attack/"
     },
     {
-      "title": "Malicious npm Packages: How to Monitor Your Exposure",
-      "url": "/go/v1/AQYVo97HJwovayCy0AE2qYBptXkGjdffztumF-eDglwl2wUPPN2vBFpaO_mXqIeBnb8rAn18hPZhCGUyZG4sH-nP4D7zP14bS4FOU7jVQTvEsb_BUtaVkMCR-d-AZzYJs8z3P5UlQo-n7oVmY3k5bnhcLJMGOfHZbL2UfduEjJOOYwIC2UcpTcFCfyd310aEse79y8ghk8zZTVPi3hbG3iybYIKHg8Fk7lu0dZZZ3_DsWBfPaS59-9bA2SXiQF-H8i6M1HlPMQI"
+      "title": "npm Supply Chain Attack Timeline and Defenses for 2026",
+      "url": "https://tuxcare.com/blog/npm-supply-chain-attacks/"
     },
     {
-      "title": "npm Supply Chain Attacks and How to Defend Your Dependencies",
-      "url": "/go/v1/AQYVo97HJwovayCy0AE2qYBptXkGjdffztumF-eDg4-9MvUY6wdmjP0ym1s4KZF7l7H6BKW2iGXcf3O2DkkbzXdVomGvH721k6hjASjagovxCxkyiRN46Z4ZPooM9598oaYVrknZV4hF-pBJkPYW4cuUfFlYE05orjUctuSJJj9OMD8XboxANeR9vPYJZ6L8_SrSLcM56xuZrAcg89fLmbrNsGwJ"
+      "title": "Secure PyPI Packages - Enterprise PyPI Security",
+      "url": "https://www.bing.com/aclick?ld=e885_4ZLWIKywSer_LkEXY2TVUCUy_4r78AoldsLv_jKjv6CDF-Ugc6GX8zQZ9yBvdpFbqFDuo0PyVUBmm8ql0u5F2-8l20t9lwBMP-CGyHOCpIZYo4W9VHmZLGbtzR6RrvRsfcphEeKmdax-Y00iK1UFTHA8vojOh_jSL2Wwl41PaxAxL4ltAm8Kj7W4wq7J_cUjodVZrfwrNNwJEFyjh0o51b58&u=aHR0cHMlM2ElMmYlMmZhZC5kb3VibGVjbGljay5uZXQlMmZzZWFyY2hhZHMlMmZsaW5rJTJmY2xpY2slM2ZsaWQlM2Q0MzcwMDA4NDM0MTU4MDkzNCUyNmRzX3Nfa3dnaWQlM2Q1ODcwMDAwOTEyNjA4MjEyMSUyNmRzX2FfY2lkJTNkNDA1NTA3ODI5JTI2ZHNfYV9jYWlkJTNkMjQyMTQ3NzMyODclMjZkc19hX2FnaWQlM2QyMDA4ODkxODM5NzglMjZkc19hX2xpZCUzZGt3ZC0yNDgwNTgyNjA1ODczJTI2JTI2ZHNfZV9hZGlkJTNkODEwODkxMzAzOTIyMDQlMjZkc19lX3RhcmdldF9pZCUzZGt3ZC04MTA4OTQ1MzQwNTIxMSUzYWxvYy0xOTAlMjYlMjZkc19lX25ldHdvcmslM2RvJTI2ZHNfdXJsX3YlM2QyJTI2ZHNfZGVzdF91cmwlM2RodHRwcyUzYSUyZiUyZnd3dy5pYm0uY29tJTJmcHJvZHVjdHMlMmZsaWdodHdlbGwlM2Z1dG1fY29udGVudCUzZEFPQyUyNm1zY2xraWQlM2Q3M2UyNzZmYjZhYTkxNWUzZWEzZTFkZGE5N2I0MGJlOQ&rlid=73e276fb6aa915e3ea3e1dda97b40be9"
     },
     {
-      "title": "Microsoft\u2019s Agent Framework PyPI package compromised to steal credentials",
-      "url": "/go/v1/AdG-E6S4P-MlayCy0AEcD0NV44EASO40vW8jRU0_gDnr1BB_2Fobyi0rwko8MKpKbeaSbSNYuFUG43C1VAiYCWsEfoq59WZghF0j4zRTO1BSOoIFOfYrTnaYXZ0mI3ddAWxILwRvIB6RT48vGSF5IVb1Ry-TLmHrac3IyfKgYYjjnwfU6Rw8cH6K9lkFxj-dJYa5BcPgZQ6puMVHX1TdBMf0oHMzjDYy_Z887dD2wNHumKpmRC88hPmUrPCbPfKBg48PW1UFzsJnHq84l_Qryv14pxdqfXpBwMnsYGWbplBEMDLINYUNyicoDg"
+      "title": "Be Alert On Malicious Traffic - Detect Threats In Real Time",
+      "url": "https://www.bing.com/aclick?ld=e8MD5MGebZ3oZQ3buMZlc5KTVUCUwPfdhK9EPcPDfwr_rE5qXqL77SpfN59coHVLZGFIKYOpkcDFICt5Zsqc0dVjWeRzy8qIuSwlXjaQB1-zSSxKGC8sJNtgkYcFvLuezxbtKvbQGIcLH_SsuJbK-0A9I5z3KWKENGnqAsRNW2OnHoPUjW1A9OIefLxriK7CZIusBdzacxm_ahpraDvXmtu2_AW3w&u=aHR0cHMlM2ElMmYlMmZtb25pdG9yLmx1bmlvLmFpJTJmdjMuMCUyZnRlbXBsYXRlJTNmYWNjaWQlM2QxNjg5NiUyNnVybGRlY29kZSUzZDElMjZrdyUzZG1hbGljaW91cyUyNTIwbmV0d29yayUyNTIwdHJhZmZpYyUyNm10JTNkcCUyNm53JTNkbyUyNmNwbiUzZDQyODMyOTI0MCUyNmRldmklM2RjJTI2ZGV2bSUzZCUyNmxvY3AlM2Q2NzExMyUyNmxvY2klM2QlMjZwbCUzZCUyNmNyJTNkJTI2YWRwJTNkJTI2c2FkdCUzZCUyNnVybCUzZGh0dHBzJTI1M0ElMjUyRiUyNTJGd3d3LmRhdGFkb2docS5jb20lMjUyRmRnJTI1MkZzZWN1cml0eSUyNTJGZGV0ZWN0LW1hbGljaW91cy10cmFmZmljLXNvdXJjZXMlMjUyRiUyNTNGdXRtX3NvdXJjZSUyNTNEYmluZyUyNTI2dXRtX21lZGl1bSUyNTNEcGFpZC1zZWFyY2glMjUyNnV0bV9jYW1wYWlnbiUyNTNEZGctc2VjdXJpdHktY2xvdWRzaWVtLW5hLWVuLW1hbGljaW91cy10cmFmZmljLXNvdXJjZXMlMjUyNnV0bV9rZXl3b3JkJTI1M0RtYWxpY2lvdXMlMjUyNTIwbmV0d29yayUyNTI1MjB0cmFmZmljJTI1MjZ1dG1fbWF0Y2h0eXBlJTI1M0RwJTI1MjZpZ2FhZyUyNTNEMTMwMjkyMTY0OTUxNzA5NSUyNTI2aWdhYXQlMjUzRCUyNTI2aWdhY20lMjUzRDQyODMyOTI0MCUyNTI2aWdhY3IlMjUzRCUyNTI2aWdha3clMjUzRG1hbGljaW91cyUyNTI1MjBuZXR3b3JrJTI1MjUyMHRyYWZmaWMlMjUyNmlnYW10JTI1M0RwJTI1MjZpZ2FudCUyNTNEbyUyNTI2dXRtX2NhbXBhaWduaWQlMjUzRDQyODMyOTI0MCUyNTI2dXRtX2FkZ3JvdXBpZCUyNTNEMTMwMjkyMTY0OTUxNzA5NSUyNm1zY2xraWQlM2Q3ZDI2YTljYWZkOTAxOTcxZjc4OGMyZWIwMDhkZGFiZg&rlid=7d26a9cafd901971f788c2eb008ddabf"
     },
     {
-      "title": "Attackers Compromise Microsoft's Agent Framework PyPI Package to Steal Cloud Credentials",
-      "url": "/go/v1/AdG-E6S4P-MlayCy0AEcD0NV44EASO40vW8jRU0_gdCPNE9x6HYDxpZtF1gEfqFoWxV--96fwqT7IvgL2vXh8D3nYWQu4Y5mtz-f-i5jTle3b_kbb9e9Dyds9H7N7LiJxSGDVQdDXYzuZrlC_0t70iQ-f0fGbZDL2WjHb8Uk5VEBC304CPcu6hVPWsRuA_lriYZjZVn2IEvuxRBpAFZJrYjOBScuW3LK470QJr30b3AXiXb2VgnP0e_B0VxWpQE"
+      "title": "Malware-Free PyPI Packages - 16K+ Projects From PyPI",
+      "url": "https://www.bing.com/aclick?ld=e8qcJlo1zdzajMQfE5kWcchzVUCUw0ghHrABiJapP9j61VIl8k0or6nhAxuALityoO3aPzyTNJ_E_uW_X75OhAvNUgqGRKw04fL2YIkZ2hkVXlaRXlS6qxSLnfuDHiEb_UQsGx8rnHHxHfOu3rmFcMktCDyfOdRco-iWAmvXl8fBN1CECEa13jDhNtRLOXp8RG4ktJFJSMzB9rhQd8zjcU1NntgS8&u=aHR0cHMlM2ElMmYlMmZ3d3cuY2hhaW5ndWFyZC5kZXYlMmZwcm9kdWN0cyUyZmxpYnJhcmllcyUyZnB5dGhvbiUzZnV0bV9hZCUzZDczNjY3NjU2Mjk4MzQ4JTI2bXNjbGtpZCUzZGQwOGMyZmJhNDE4NzE3MzM3NjNiNDQ5YmJjOWE4NGRlJTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkYmdfc19hbWVyX2FjcV9nZW5lcmljX2JvZiUyNnV0bV90ZXJtJTNkbWFsaWNpb3VzJTI1MjBweXBpJTI1MjBwYWNrYWdlcyUyNnV0bV9jb250ZW50JTNkbGlicmFyaWVzX3B5cGk&rlid=d08c2fba41871733763b449bbc9a84de"
     },
     {
-      "title": "We caught the agent-framework PyPI compromise six minutes after it published",
-      "url": "/go/v1/AdG-E6S4P-MlayCy0AEcD0NV44EASO40vW8jRU0_gtq0uo2QEOdYRVSqxUcT3UaWizPoo5-K60s94DDK94JoBc5M4XeBBvSOq2XONXodSZynGG-vBlKcSe7ohT83A3MZw3nYyDyhL75lC0vnt5IqEbnL7vCVBHxpDOD2BIdUfp00Xuj-vxTQ-9x2rhvHqHaxZx-iefkFQZp1L8meXG-3YYt2zrlnDb4UiQgI7VmRmOhbsEkkpInwOO2LpGIBTc10ugLzhH5WP6K_lyuxSOPlLM-6hG-RuLfvzAM8WC_OZ1sRQdroD8Xo7-P1rArAD9cYUiIG"
+      "title": "Attackers Compromise Microsoft's Agent Framework PyPI Package ...",
+      "url": "https://thehackernews.com/2026/11/attackers-compromise-microsofts-agent.html"
     },
     {
-      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-      "url": "/go/v1/AdG-E6S4P-MlayCy0AEcD0NV44EASO40vW8jRU0_gxq5QCOIDecusrZGyJ4Tqe6mm3C5ZCdoW0ceOA4vL123AnzFiKhXFxevsOf6aKyLuoQG0TpiR8Pa5U-euZhBdjM95VAwl0Bv2WHrGSlAVRei0qUuhwcpbuF2LLjJ28JiRjBl4oxqAnNUCWzB9PeDlbUxiLROLT_2HqIajQkFVqCmEvgZuythgMRJYSkzWB93xY-qu-O9YFerMu_FV7ZABQ"
+      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public ...",
+      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html"
     }
   ]
 }
