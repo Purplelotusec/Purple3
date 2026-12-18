@@ -1,9 +1,57 @@
 {
-  "generated_at": "2026-12-17T01:51:41.816759+00:00",
+  "generated_at": "2026-12-18T00:52:32.903848+00:00",
   "window_days": 30,
   "source": "GitHub Advisory Database (api.github.com/advisories)",
   "count": 100,
   "advisories": [
+    {
+      "name": "baserproject/basercms",
+      "ecosystem": "composer",
+      "affected_range": ">= 5.0.0, <= 5.2.9",
+      "patched_version": "5.2.10",
+      "severity": "HIGH",
+      "summary": "baserCMS Admin API SQL injection via unvalidated query conditions",
+      "published": "2026-12-17T22:23:37Z",
+      "ghsa_id": "GHSA-w8m6-r35w-9xrq",
+      "cve_id": "CVE-2026-59872",
+      "source_url": "https://github.com/advisories/GHSA-w8m6-r35w-9xrq"
+    },
+    {
+      "name": "fulgur",
+      "ecosystem": "rust",
+      "affected_range": ">= 0.6.0, < 0.33.0",
+      "patched_version": "0.33.0",
+      "severity": "HIGH",
+      "summary": "fulgur denial of service via quadratic style processing",
+      "published": "2026-12-17T20:43:17Z",
+      "ghsa_id": "GHSA-v8x5-rchq-jr47",
+      "cve_id": "CVE-2026-68540",
+      "source_url": "https://github.com/advisories/GHSA-v8x5-rchq-jr47"
+    },
+    {
+      "name": "wwbn/avideo",
+      "ecosystem": "composer",
+      "affected_range": "< 29.1.0",
+      "patched_version": "29.1.0",
+      "severity": "MEDIUM",
+      "summary": "AVideo: SSRF in encoder URL fetch after incomplete fix",
+      "published": "2026-12-17T19:45:26Z",
+      "ghsa_id": "GHSA-fr98-mjq9-7jmj",
+      "cve_id": null,
+      "source_url": "https://github.com/advisories/GHSA-fr98-mjq9-7jmj"
+    },
+    {
+      "name": "j0k3r/graby",
+      "ecosystem": "composer",
+      "affected_range": "< 2.5.2",
+      "patched_version": "2.5.2",
+      "severity": "MEDIUM",
+      "summary": "Graby: Stored cross-site scripting via ineffective HTML sanitization",
+      "published": "2026-12-17T19:38:15Z",
+      "ghsa_id": "GHSA-rhpm-4qpj-gpx6",
+      "cve_id": null,
+      "source_url": "https://github.com/advisories/GHSA-rhpm-4qpj-gpx6"
+    },
     {
       "name": "monailabel",
       "ecosystem": "pip",
@@ -1155,54 +1203,6 @@
       "ghsa_id": "GHSA-5j8x-q7q6-58j5",
       "cve_id": "CVE-2026-87001",
       "source_url": "https://github.com/advisories/GHSA-5j8x-q7q6-58j5"
-    },
-    {
-      "name": "AbstractIntegratedModule",
-      "ecosystem": "pip",
-      "affected_range": ">= 0.1.0, < 0.8.2",
-      "patched_version": "0.8.2",
-      "severity": "MEDIUM",
-      "summary": "AbstractIntegratedModule: Exposed authentication Security Vulnerability in the P2P Layer",
-      "published": "2026-12-11T22:19:03Z",
-      "ghsa_id": "GHSA-fph3-ppxq-vg3g",
-      "cve_id": "CVE-2026-97383",
-      "source_url": "https://github.com/advisories/GHSA-fph3-ppxq-vg3g"
-    },
-    {
-      "name": "async-upnp-client",
-      "ecosystem": "pip",
-      "affected_range": "<= 0.47.0",
-      "patched_version": "0.47.1",
-      "severity": "LOW",
-      "summary": "async-upnp-client: SSRF via unvalidated service URLs and weak discovery-location validation",
-      "published": "2026-12-11T22:17:09Z",
-      "ghsa_id": "GHSA-94v4-2fvf-ff8p",
-      "cve_id": "CVE-2026-75515",
-      "source_url": "https://github.com/advisories/GHSA-94v4-2fvf-ff8p"
-    },
-    {
-      "name": "adminneo-org/adminneo",
-      "ecosystem": "composer",
-      "affected_range": ">= 4.6.0, < 5.5.1",
-      "patched_version": "5.5.1",
-      "severity": "MEDIUM",
-      "summary": "AdminNeo: X-Forwarded-Prefix open redirect",
-      "published": "2026-12-11T22:16:22Z",
-      "ghsa_id": "GHSA-r2r4-v3vq-qv2g",
-      "cve_id": "CVE-2026-96635",
-      "source_url": "https://github.com/advisories/GHSA-r2r4-v3vq-qv2g"
-    },
-    {
-      "name": "btrfs-backup-ng",
-      "ecosystem": "pip",
-      "affected_range": "< 0.8.4",
-      "patched_version": "0.8.4",
-      "severity": "MEDIUM",
-      "summary": "btrfs-backup-ng: Raw-target encryption silently ignored \u2014 backups written in plaintext",
-      "published": "2026-12-11T22:15:09Z",
-      "ghsa_id": "GHSA-vr25-6vrh-869j",
-      "cve_id": "CVE-2026-86057",
-      "source_url": "https://github.com/advisories/GHSA-vr25-6vrh-869j"
     }
   ]
 }
