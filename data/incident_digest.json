@@ -1,56 +1,56 @@
 {
-  "generated_at": "2026-12-18T13:45:42.270361+00:00",
+  "generated_at": "2026-12-19T13:03:31.509906+00:00",
   "model": "llama3.2:3b",
   "search_backend": "DuckDuckGo via duckduckgo-search (open source, no API key)",
-  "digest_markdown": "The article discusses a recent campaign of malicious packages on the Python Package Index (PyPI) that use a novel technique called \"DevGating\" to evade detection. The campaign, which has been active since September 25, 2026, has released eight packages that appear to be legitimate but contain malicious code.\n\nHere are the key points:\n\n1. **DevGating technique**: The malicious packages use the victim's Python dependencies as a key to unlock the payload. The attacker uses the name of a module loaded alongside \"requests\" to decrypt the payload.\n2. **Two packages per wave**: Each wave consists of two packages, a front package and a helper package, uploaded from different accounts. This makes it difficult for scanners to detect the malicious behavior.\n3. **Split payload**: The main payload is split across the two packages, with the front package shipping a working mail parser library and the helper package shipping the malicious code.\n4. **Pickle file disguise**: The malicious code is disguised as a configuration file (\"default.config\") within the front package, which is only loaded when the helper package is imported.\n5. **Persistence**: The malicious code establishes persistence by means of a .pth file that ensures it runs automatically when the interpreter starts, irrespective of whether the package exists or has been uninstalled.\n6. **Remote access trojan (RAT)**: An earlier wave is said to have delivered a RAT.\n7. **Eight identified packages**: The identified packages are:\n\t* mailreader (versions 2.7.1, 2.7.2)\n\t* confext (version 0.7.2)\n\t* webreader\n\t* pafer\n\t* resion\n\t* pafex\n\t* colook (version 1.1.3)\n\t* basic-crypt (versions 1.5.2, 1.5.3)\n\nThe article highlights the importance of using a secure Python registry endpoint, such as Chainguard, to block malware, patch CVEs, and fix zero-days before AI-assisted attackers can strike.",
+  "digest_markdown": "* A supply chain attack against the open-source deployment platform Bex resulted in the exposure of sensitive production secrets after an attack. [1]\n* Attackers manipulated GitHub\u2019s popularity metrics to lure users into downloading credential-stealing malware in a campaign involving more than 3,500 malicious GitHub repositories. [2]\n* Dependency confusion is one way attackers may exploit how a build resolves package names, while software supply chain attack is the broader category covering compromised packages. [3]\n* Over 5,400 malicious npm packages were published between December 2025 and October 2026, with 89% of them being attacker-created malware packages that constituted 0.2% of its recorded downloads. [4]\n* Attackers compromised Microsoft's official Agent Framework Python package on PyPI, publishing two malicious versions designed to steal cloud credentials. [5]",
   "sources": [
     {
-      "title": "Worldwide software supply chain attacks tracker (updated daily)",
-      "url": "https://www.comparitech.com/software-supply-chain-attacks/"
+      "title": "Supply chain attack compromises Bex open-source platform | MSSP Alert",
+      "url": "/go/v1/AbbO5yTd3UAIayaASAFOAqIwweY-HPog1-pB7EBHgX2_VWvG4Dxo_-bWlLKL5HyxPcww-PJPGDSgWzjYwL7YAHtdJQuem7DHzDOFRz8e-y-AtknSJ2n6ln5dZ6Dgp202n3dtqfZJe5svRONN_7qYKrnIJH3QeV4ui6Gwb883XF4xOLpCAzO3XgKUI-zBjdVgBxD4FzHvC4uHTWb9eNfjJ71vY3I8zRC429NQdTayv5joqvu7WmzEFSStL088kDGpyc3U6yt94upmfAg"
     },
     {
-      "title": "Agentic offensive framework used in software supply chain ...",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
+      "title": "Over 3,500 malicious GitHub repos expose blind spots in supply chain defenses | InfoWorld",
+      "url": "/go/v1/AbbO5yTd3UAIayaASAFOAqIwweY-HPog1-pB7EBHgjvg8WUU7LnYUMuCw8Bspc5gfc2-bs7hje2FLN3nirkLW5sSuiIsGX68F4Y_VB2D-CUEFhxAIXVzs5pgyqTKmFQrnYJ7rjmGkHLkYsMk9JsnRgT2tke4NcjvbiToEXmDb8Sur12g8aB4MPBKcaZzULuY7iFQEv57YyyBYNDuvAi6b_Y7VxIb4IUgIsbs13h60iDGPlqiTbAPXTMZCkjnmbyLmCl1-LhIRpNc3r6Y9-RC3I8y0wntI5_08FRqBpqpTa5XX0cKWAtvrFfmDDuK2B8B"
     },
     {
-      "title": "Supply Chain Attack Examples: 2026 Incidents and Lessons ...",
-      "url": "https://panorays.com/blog/supply-chain-attack-examples/"
+      "title": "Software Supply Chain Attacks: Vectors, Examples and Defenses",
+      "url": "/go/v1/AbbO5yTd3UAIayaASAFOAqIwweY-HPog1-pB7EBHhDHboV9R6mnu_lhAEryvBot9hkdqfmGwFalqFAYt2VDDiVsv15JoPkfwosLQgnCHwFL65MnNkVjCGlMIGe9aoSmw1O9lABGArC4ohY-U2dk8FDqYOK42urxNB_RwLLj73fWKyn7l-JkIQVtHVcH152-Hd8ZnbJGYj0AASR_m8jgKZ_Lon3DWWlR16GuxwwM"
     },
     {
-      "title": "This Year's Biggest Supply Chain Attacks Came Through Code ...",
-      "url": "https://finance.yahoo.com/technology/ai/articles/years-biggest-supply-chain-attacks-140000679.html?fr=sycsrp_catchall"
+      "title": "Software Supply Chain Attacks: Vectors, Examples and Defenses",
+      "url": "/go/v1/AbbO5yTd3UAIayaASAFOAqIwweY-HPog1-pB7EBHhkPh-kayL2jEhPi7mFi4M3N89QiFkaVpo3e6jr0yQUvZKkLWW-CCwcvJRgmxk4EYp5Cnu01xBOKsCVOjB4vqwqtz3jtyOa6IzoByBxpfswgHsudNfEqQKzF3ser9QFZi7WtIl2DDe78dlObIkw5crDdcfeBaaEVFXvZYV7ZQ--eMaJTsIv2MmKAv1yoJ"
     },
     {
       "title": "What 5,400 Malicious npm Packages Reveal about Software Supply Chain Risk in 2026 | Databricks Blog",
-      "url": "/go/v1/AevrF7-HjmEHayU4oAF1oD7-GVi-feH8vmtdk8kcgPvwgYEsasTQjdScWHCAPLLp9eTN3krX_HXIlmmLb30SFcNrKJq_8fgxeTawvt4kxfbL_7SiFJbr9SmA0JUtSGnuSguN89FXswq4xBfd9R0rLTlTUFHb-pbYh3mK1JsVAGRA1NBGcEQGDQtPuYiZR_NeHKFNXR7iRa2MaU6RZlsOAtadw4UhZMjgcLIIAys-9EsNkHb2-Mzml7iESgCrVaJDoX7fbZiS3DnNBZ7jEpqi3niAx2k5G-ivDx10IVT5UQM"
-    },
-    {
-      "title": "Over 416 npm package versions compromised in\u2026 \u00b7 Deniz Genc",
-      "url": "/go/v1/AevrF7-HjmEHayU4oAF1oD7-GVi-feH8vmtdk8kcgTA1P-t3NEJOJcqD06YkK6vmShAPGkhmC5STtovDct1Ph8SJKFy21p6sjdfnAUwO-TZIW_qTUR4gpO9qRBcF8iM_TwMHAD5jiqxZoz9B4SxUKrXoRBwd_B_ib5cN4r5A-jol5x0PHs9h4Ns0xpm48GB80pYQ0k5anwR2L8ihHDU3A2Dyvjreu1xrL1oZtoanX5C2OzUpZVV8HMrR9F1gT-jeVj4XOS0riVu24oUtpNxxwn05ywA"
+      "url": "/go/v1/AWIpYqBo_r3uayaASAFpJwaDshUzhYZ9J87m297WgMlGevm3wc7Xj05m_v2SsfU8WTYx6lMMFl43oiIhyl_QRDAEWuHeWhUXbkj5V2dF3jdFBsVgj9sz8SWcvCIwsz2jOIYjTlr0MFGi7CTV-O1s2tou9CgWnZHm4aDJRBVuvj-QBe5_fvKzkMutpFBhKQIgTuTqtcSjrR28s8fPaY4ddQtbDEBoKIc2my65v8L7D0CzvIYTML4dDoPZOsAuhViKqK-v-Dg5VRAU81xrDTEA46wCSNhRGkXjIWPakYisvg0"
     },
     {
       "title": "npm Malware | Latest Attacks & How to Stay Safe",
-      "url": "/go/v1/AevrF7-HjmEHayU4oAF1oD7-GVi-feH8vmtdk8kcgl4KUbTWKl55XdH7CjcyBwbFO44A0dpTyy_ca6gyWrBjxLsnodP3mhvevTGJEWt8uEXWwftlExEpPfONIHSj07cn1dubySAMwY9_Aivaw5CEX7_T9wC51a-Qj0Nyiwj0dMk4O4zHPDDOg39J94WxyrwOEdw9_1EN"
+      "url": "/go/v1/AWIpYqBo_r3uayaASAFpJwaDshUzhYZ9J87m297WgaIFLbcrrzF0AoAYzoJFWmlakmm1_zCRVDbmhz9xaLlWZUcLTUo0kC6g0DOHd1gC_eGlSHjkbod-hmaUCnvOjJTJPB3JmCaVIPm8ZPvi6hIVIdbu4fH3eXjuttkGYBRiP0MdSLXaRzElEEqbSr5rfTTzCIYYXM0I"
     },
     {
-      "title": "npm Supply Chain Attacks and How to Defend Your Dependencies",
-      "url": "/go/v1/AevrF7-HjmEHayU4oAF1oD7-GVi-feH8vmtdk8kcgwSk3iwwPgNgFJmI628ICcNsr5DjbBQ2Jxkj42Z53ZW7WpG-G7WjqaCYoOPgXkxHDsdLLqXOHOgGJmXGLxWSIejWFEmrmNmAEmLNZ1tYdfEpcYbXiPdQ52jquMHEwtZXUPKphXMkzQqoayWBeOnG24pHDGrTh0w1DK5qWJi4jAxJi1jrAucK"
+      "title": "Over 416 npm package versions compromised in\u2026 \u00b7 Deniz Genc",
+      "url": "/go/v1/AWIpYqBo_r3uayaASAFpJwaDshUzhYZ9J87m297Wgm9UL2qvEnPNlkWtro-dnzvkan-rJMG16fGHbJnKffphDpvciFivTm8Xq3xZBLdfMfyk252jpy7rmL6iwC-qtoylz9wP2dwTBBBYnBQNf-F2h7s7LypLcD9JuOcyf_qlT9BZdu5yQeq7CDy-xmAjwKBJwPfkoZtim_XEyBHHP7MvVxQCg5TCwvVzZxqugVCRfDwL7I4seKf4BRFJTMkjb33ing0Rc1r4vQmknjXHdOUOH_abNQU"
     },
     {
-      "title": "Secure PyPI Packages - Enterprise PyPI Security",
-      "url": "https://www.bing.com/aclick?ld=e8gX-_aaBC2YDQ5JH3YPjlzTVUCUz-3XkBq8aO6DIatENxBp9X9f1_orEAvUIfixUECgm_2hMfRIbm6z55BDnfQuhfbhvntco1PYZdDd31TKO91S4YX1QmboFeQOyYjIE8BpohTxvzb5v-HTEpG5t7OH1UHfwQA6_aO3PJj1P-kLSL95E-j8fx4pjWQbChx0NV6HF5jzmJ2fIUOyw9OzXXYeVa0gU&u=aHR0cHMlM2ElMmYlMmZhZC5kb3VibGVjbGljay5uZXQlMmZzZWFyY2hhZHMlMmZsaW5rJTJmY2xpY2slM2ZsaWQlM2Q0MzcwMDA4NDY5NDk5OTU1OCUyNmRzX3Nfa3dnaWQlM2Q1ODcwMDAwOTEyNjA4MjEyNCUyNmRzX2FfY2lkJTNkNDA1NTA3ODI5JTI2ZHNfYV9jYWlkJTNkMjQyMTQ3NzMyODclMjZkc19hX2FnaWQlM2QyMDA4ODkxODQwNTglMjZkc19hX2xpZCUzZGt3ZC0yNDgwNTgyNjA1ODczJTI2JTI2ZHNfZV9hZGlkJTNkODEwODkxMzAzOTIyMDQlMjZkc19lX3RhcmdldF9pZCUzZGt3ZC04MTA4OTQ1MzQwNTIxMSUzYWxvYy0xOTAlMjYlMjZkc19lX25ldHdvcmslM2RvJTI2ZHNfdXJsX3YlM2QyJTI2ZHNfZGVzdF91cmwlM2RodHRwcyUzYSUyZiUyZnd3dy5pYm0uY29tJTJmcHJvZHVjdHMlMmZsaWdodHdlbGwlM2Z1dG1fY29udGVudCUzZEFPQyUyNmdjbGlkJTNkMzU3OWFhM2U5MDAyMTcyOThkMTBjMTFiYThhYzM4MDclMjZnY2xzcmMlM2QzcC5kcyUyNmdhZF9zb3VyY2UlM2Q3JTI2Z2FkX2NhbXBhaWduaWQlM2QyNDIxNDc3MzI4NyUyNiUyNm1zY2xraWQlM2QzNTc5YWEzZTkwMDIxNzI5OGQxMGMxMWJhOGFjMzgwNw&rlid=3579aa3e900217298d10c11ba8ac3807"
+      "title": "npm Malware Today: New Malicious Packages and How to Check",
+      "url": "/go/v1/AWIpYqBo_r3uayaASAFpJwaDshUzhYZ9J87m297Wg9S1ikFC2RMKmqTN_NUYD_lvDSjJeczop6xUDrW2jII9gYV4Ti7dJGKG7nzU2GBOShxGSXtlaxPyt4GMQ6T1bXQJ4hiNgGdyzftsOi6RhYuMNcYVU6SdEbWQSjODVur_aaTFQfTQ7z270qLmmP50wIh0QKZlthvsqRiA1CbTm8Oe4AsJqe39LCNU-aS8MZZayRNItZ_SsI0JMrc_UkGDoWeNZ-_975ilcYMEGa3UyvgxBg"
     },
     {
-      "title": "Secure PyPI Packages - Block Malicious PyPI Packages",
-      "url": "https://www.bing.com/aclick?ld=e8J8iJ5rrXbbVsn5-bWpZE0TVUCUygbKXgUPk4cm1NQ929V_DwyOgy2vTMlN0jiGX2xS9bbg1Vvkj60e9CrJMyICGxXukA6RsyHmynyTc8tChqgcQa9oGU3UhCKyZO3AEXQKC9fO09EqPUk55BozBKLSYadHqDSMPLdnjF-qyzwDc3m9X4WlRcNv_Eb7hlcKXjnZAqlVFcqYk9NDzK-Hg35bwk44s&u=aHR0cHMlM2ElMmYlMmZ3d3cuY2hhaW5ndWFyZC5kZXYlMmZwcm9kdWN0cyUyZmxpYnJhcmllcyUyZnB5dGhvbiUzZnV0bV9hZCUzZDczNjY3NjU2Mjk4MzQ4JTI2bXNjbGtpZCUzZGRiYTc0YmY2NmU3ODFlY2Y2MzM2MjBkMzU2ZDZlNjgyJTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkYmdfc19hbWVyX2FjcV9nZW5lcmljX2JvZiUyNnV0bV90ZXJtJTNkbWFsaWNpb3VzJTI1MjBweXBpJTI1MjBwYWNrYWdlcyUyNnV0bV9jb250ZW50JTNkbGlicmFyaWVzX3B5cGk&rlid=dba74bf66e781ecf633620d356d6e682"
+      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+      "url": "/go/v1/ASR066Q2EHmeayaASAH7azDKIIczbqJK1exEA-OrgPuwuaP88dm-iYRNy4O7N2H_yTQQrrpwCGNe74bk3D-fT7A70FGG58yZxGGiwfZy4wMktEAHLJ4jECWcpZR5-Ice6YMvJ3VxXtgwXR1p7qaViQG2VHhRFMJBovYqBML3NaM-vu2qfvC9ZKfL1FSCouOb0OspT1Ic1SwZpedmG1hW98nrjOyu6Hzgp-R4DAf-LVvkKC4vP0SCa4m0ZIPnBg"
     },
     {
-      "title": "Malicious PyPI Packages Now Stay Hidden Until a Common ...",
-      "url": "https://thehackernews.com/expert-insights/2026/12/malicious-pypi-packages-now-stay-hidden.html"
+      "title": "14 Malicious PyPI Packages Target Crypto Developers | OX Security",
+      "url": "/go/v1/ASR066Q2EHmeayaASAH7azDKIIczbqJK1exEA-OrgSuejU4dnosb9ZKsYUeJ_mq2qpZVKjx6OuO8Krhwp2ubhYosz8BhWbYNKURtRWwYxp4juk65fpaNHIB9E7hhJ97fAk9uyv7WbsVMGW8pO1CJD-rLWnU5l97Jk0bgNRv3EfJJQ9_UT2jd0461LvTnqnq_MBVQ1vbOdGGxU9Z_Km-oJ657nO-duOrQ8CJ1-tGSAJTg6Y2QZpvMrYeOmxBgeKFt51Q6SxiB0x0KtDxWzwtSHAG4Utdp2y586FOZ8_9FVq7ir-YK77awZQo"
     },
     {
-      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to ...",
-      "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html"
+      "title": "Microsoft\u2019s Agent Framework PyPI package compromised to steal credentials",
+      "url": "/go/v1/ASR066Q2EHmeayaASAH7azDKIIczbqJK1exEA-OrgiTo-vaarMv_0_1iVVX6Z0w1sF2w5TiWqu3k0X5Mzpvtu3rvKkavgONOsdmVHfSh34lggwtBh44ZcLgX1EGV9kI8YQ18nXSCGbVvWuEbRzQi8OCSyeT1pb7AuI8Yb9lSGwwJFEEzpcV8To5r2qEmFES9VNpmdRTY4heiAiOIFsXW05Kmcx61C90u_knGoGKvBbu5jJXq89G-tXdQeGCkr9qs9NVH-8mqkOHyc7cxb0GO7Vm14XCt-IeW3D9i_uZ4w27tXOfA83KplNYJAg"
+    },
+    {
+      "title": "Attackers Compromise Microsoft's Agent Framework PyPI Package to Steal Cloud Credentials",
+      "url": "/go/v1/ASR066Q2EHmeayaASAH7azDKIIczbqJK1exEA-Org09hFxVw52qC6IF8CswcYhxjsVSXX74IBQuUp44ybgo1tNmvv2cQcfuQ4qrowJXhC1z9ykvrrEbMB3bcFTf-GIIoweVQAtTRda11hVdr7ixywHYMaaCiWmWWfLo588ItZmlr-vxD9iMjgMKr4yrm_6Ldqs7I-xDt62zYo47NXxTSOWcVzRhewtA-4e_eNMEMcJUNEmpjiYQ-3JbHsymnSgE"
     }
   ]
 }
