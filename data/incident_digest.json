@@ -1,56 +1,56 @@
 {
-  "generated_at": "2026-12-19T13:03:31.509906+00:00",
+  "generated_at": "2026-12-20T13:10:40.142905+00:00",
   "model": "llama3.2:3b",
   "search_backend": "DuckDuckGo via duckduckgo-search (open source, no API key)",
-  "digest_markdown": "* A supply chain attack against the open-source deployment platform Bex resulted in the exposure of sensitive production secrets after an attack. [1]\n* Attackers manipulated GitHub\u2019s popularity metrics to lure users into downloading credential-stealing malware in a campaign involving more than 3,500 malicious GitHub repositories. [2]\n* Dependency confusion is one way attackers may exploit how a build resolves package names, while software supply chain attack is the broader category covering compromised packages. [3]\n* Over 5,400 malicious npm packages were published between December 2025 and October 2026, with 89% of them being attacker-created malware packages that constituted 0.2% of its recorded downloads. [4]\n* Attackers compromised Microsoft's official Agent Framework Python package on PyPI, publishing two malicious versions designed to steal cloud credentials. [5]",
+  "digest_markdown": "* A supply chain attack against the open-source deployment platform Bex resulted in the exposure of sensitive production secrets [1].\n* Over 3,500 malicious GitHub repos expose blind spots in supply chain defenses [2].\n* 5,400 malicious npm packages were published between December 2025 and October 2026, with 89% of the set being attacker-created malware packages [3][5].\n* Attackers compromised Microsoft's Agent Framework PyPI package to steal cloud credentials [4][9].\n* 14 malicious PyPI packages targeted crypto developers [11].",
   "sources": [
     {
       "title": "Supply chain attack compromises Bex open-source platform | MSSP Alert",
-      "url": "/go/v1/AbbO5yTd3UAIayaASAFOAqIwweY-HPog1-pB7EBHgX2_VWvG4Dxo_-bWlLKL5HyxPcww-PJPGDSgWzjYwL7YAHtdJQuem7DHzDOFRz8e-y-AtknSJ2n6ln5dZ6Dgp202n3dtqfZJe5svRONN_7qYKrnIJH3QeV4ui6Gwb883XF4xOLpCAzO3XgKUI-zBjdVgBxD4FzHvC4uHTWb9eNfjJ71vY3I8zRC429NQdTayv5joqvu7WmzEFSStL088kDGpyc3U6yt94upmfAg"
+      "url": "/go/v1/AW0W0FnnpnbmayfTMAFp6eT31YaMpYVwuu6qDpFOgyS5XoMbCmUT-DBc7KhWhqsinhB9mwZMWkrNGako4Yyl6V5rpCuVf3a1ZNx4DQ00SfGhv6yTVv97D8FBLt-I_lSjbOo7-aNuytG4Nvu08Hn7EhvJa0hjQ1poygsGHO7sj9lh0XfpN3aCJr_PCt-dVn9fBWWZIy95aOgQ5Jsc_3yiKQCGZARZ1tXDCZ_0bT-BVVUaCzlUo-4IACQlNCEjYwTCUkip3yoPvPO6mAY"
+    },
+    {
+      "title": "Software Supply Chain Attack Statistics 2027: 2026 Baseline",
+      "url": "/go/v1/AW0W0FnnpnbmayfTMAFp6eT31YaMpYVwuu6qDpFOhrDn2uRKWxN6g8_-qFbPURFjD4GBn34q4QjCGiXhS5iaiFPv7j4IevRoh9bssx3IQUQWUyRGHdBgW6O76_KMB-lcvZjEEggh_TyKb2FJ34bJhDdZEfnSWq8Iu6YvqEaR-6G60aaXtq41t0a9NiS5oQktqMBlZIF5EKiDF1_o2M1UMCJpqgTf3QK6kKyezk1obmEaDA"
     },
     {
       "title": "Over 3,500 malicious GitHub repos expose blind spots in supply chain defenses | InfoWorld",
-      "url": "/go/v1/AbbO5yTd3UAIayaASAFOAqIwweY-HPog1-pB7EBHgjvg8WUU7LnYUMuCw8Bspc5gfc2-bs7hje2FLN3nirkLW5sSuiIsGX68F4Y_VB2D-CUEFhxAIXVzs5pgyqTKmFQrnYJ7rjmGkHLkYsMk9JsnRgT2tke4NcjvbiToEXmDb8Sur12g8aB4MPBKcaZzULuY7iFQEv57YyyBYNDuvAi6b_Y7VxIb4IUgIsbs13h60iDGPlqiTbAPXTMZCkjnmbyLmCl1-LhIRpNc3r6Y9-RC3I8y0wntI5_08FRqBpqpTa5XX0cKWAtvrFfmDDuK2B8B"
+      "url": "/go/v1/AW0W0FnnpnbmayfTMAFp6eT31YaMpYVwuu6qDpFOh8py5EXg3xamWG-ZWWXrdpGpVyqF5I1kUx-RII8festhgxXIl0BCMZrz6b0ujh7_l8hkrEzfKJIuQB15WaJon6hCb7YEOw87wdB0tp45KbXOqS4xu2UlEw00ReLlUg5tkp-WpYDLCrjG0mc0RG5-Ga1eslalNq81Xtam16jY-HKWslNr-uc3yT6gci3H6goa8ljisVkFvN8TN2dtpyRRj9w6s0jwFBKHu62CAP7Uy0nL84xxNoF6XMxV9j72i6RE6GUQarqkr8UMxz1vJUyYTsQJ"
     },
     {
-      "title": "Software Supply Chain Attacks: Vectors, Examples and Defenses",
-      "url": "/go/v1/AbbO5yTd3UAIayaASAFOAqIwweY-HPog1-pB7EBHhDHboV9R6mnu_lhAEryvBot9hkdqfmGwFalqFAYt2VDDiVsv15JoPkfwosLQgnCHwFL65MnNkVjCGlMIGe9aoSmw1O9lABGArC4ohY-U2dk8FDqYOK42urxNB_RwLLj73fWKyn7l-JkIQVtHVcH152-Hd8ZnbJGYj0AASR_m8jgKZ_Lon3DWWlR16GuxwwM"
-    },
-    {
-      "title": "Software Supply Chain Attacks: Vectors, Examples and Defenses",
-      "url": "/go/v1/AbbO5yTd3UAIayaASAFOAqIwweY-HPog1-pB7EBHhkPh-kayL2jEhPi7mFi4M3N89QiFkaVpo3e6jr0yQUvZKkLWW-CCwcvJRgmxk4EYp5Cnu01xBOKsCVOjB4vqwqtz3jtyOa6IzoByBxpfswgHsudNfEqQKzF3ser9QFZi7WtIl2DDe78dlObIkw5crDdcfeBaaEVFXvZYV7ZQ--eMaJTsIv2MmKAv1yoJ"
+      "title": "This Year's Biggest Supply Chain Attacks Came Through Code That Changed Under Teams' Feet, Plumber Raises $2m to Stop It | Newswire",
+      "url": "/go/v1/AW0W0FnnpnbmayfTMAFp6eT31YaMpYVwuu6qDpFOibQTnGNqA2i2oGqfLuMGH5zOJHIZn2bXEkLVUueofKMvGN6dbNWWI1-x5g62vG7NGbKZd7TKTIBnQdobI_vMRni3ciLCREZOrKnPDcJgFE90J7pfV0k2HlRuZCJYpFiKyrghIoAtjKVVRnmzumF_tg9_99eAdc-TGyCKOnMX8mgfQc0gePa7Gpes3o3rEWJGdPHSq4SdIcPY1B5QCltid-xUVjdqbvKu09AQ4PFcHE3n20yzR1zQMin3P4-5E2E6mm1u9jUS5J2CC-4ZoEhtPah__dG_E18qUMDcFhN0G6qKSqkGK9OTn5QE"
     },
     {
       "title": "What 5,400 Malicious npm Packages Reveal about Software Supply Chain Risk in 2026 | Databricks Blog",
-      "url": "/go/v1/AWIpYqBo_r3uayaASAFpJwaDshUzhYZ9J87m297WgMlGevm3wc7Xj05m_v2SsfU8WTYx6lMMFl43oiIhyl_QRDAEWuHeWhUXbkj5V2dF3jdFBsVgj9sz8SWcvCIwsz2jOIYjTlr0MFGi7CTV-O1s2tou9CgWnZHm4aDJRBVuvj-QBe5_fvKzkMutpFBhKQIgTuTqtcSjrR28s8fPaY4ddQtbDEBoKIc2my65v8L7D0CzvIYTML4dDoPZOsAuhViKqK-v-Dg5VRAU81xrDTEA46wCSNhRGkXjIWPakYisvg0"
-    },
-    {
-      "title": "npm Malware | Latest Attacks & How to Stay Safe",
-      "url": "/go/v1/AWIpYqBo_r3uayaASAFpJwaDshUzhYZ9J87m297WgaIFLbcrrzF0AoAYzoJFWmlakmm1_zCRVDbmhz9xaLlWZUcLTUo0kC6g0DOHd1gC_eGlSHjkbod-hmaUCnvOjJTJPB3JmCaVIPm8ZPvi6hIVIdbu4fH3eXjuttkGYBRiP0MdSLXaRzElEEqbSr5rfTTzCIYYXM0I"
+      "url": "/go/v1/AYM-8m_gkW0uayfTMAHnz8wEzTfoKQPe8VG4g4rUgIZOfe2fpkRFDQa7clte-lpCM5hX6VWeln6rAA0ObptZAb000y6jx6jHggFovi3appM64UHhw0beoZz93gIIWTuFBhjo0rwcGkokcazONZIJBkivbFq5XssOQHbPq6PXp94WL6jw4A_H0SXSZGA1T0uCicsQWDuY5hMIxywUtDhdxjng0FEEeKTca_SigPyJhsOuCaw9SsYxdVyU37_YkuMsqSfI612HjsN7ICHShxO7K5bCanZoX0xvNgxUoPuq4Qo"
     },
     {
       "title": "Over 416 npm package versions compromised in\u2026 \u00b7 Deniz Genc",
-      "url": "/go/v1/AWIpYqBo_r3uayaASAFpJwaDshUzhYZ9J87m297Wgm9UL2qvEnPNlkWtro-dnzvkan-rJMG16fGHbJnKffphDpvciFivTm8Xq3xZBLdfMfyk252jpy7rmL6iwC-qtoylz9wP2dwTBBBYnBQNf-F2h7s7LypLcD9JuOcyf_qlT9BZdu5yQeq7CDy-xmAjwKBJwPfkoZtim_XEyBHHP7MvVxQCg5TCwvVzZxqugVCRfDwL7I4seKf4BRFJTMkjb33ing0Rc1r4vQmknjXHdOUOH_abNQU"
+      "url": "/go/v1/AYM-8m_gkW0uayfTMAHnz8wEzTfoKQPe8VG4g4rUgUVoC9TLSvgDcqc6c8H8n2z3DYXAN_FgwcK3ewSK4MgdTG7bNe1rewqrlNtf4q1y5fNvMd7P56kFHjz7vSCQ8BOgu-oPYf8vwarYUgSUO-i5ccPvvVsBQPiOJM6ue3FgraOQwrAtSAAWpgcGS6DICtTwFaKQ9WhwxjSYScWiEIRAMkL7-ACuFRJodLah8JGSOZZRjmZzN3HpBHiZaBuPCqe9fDDQ1qgq3Hbb6S1YBq0LgOrAAgI"
     },
     {
-      "title": "npm Malware Today: New Malicious Packages and How to Check",
-      "url": "/go/v1/AWIpYqBo_r3uayaASAFpJwaDshUzhYZ9J87m297Wg9S1ikFC2RMKmqTN_NUYD_lvDSjJeczop6xUDrW2jII9gYV4Ti7dJGKG7nzU2GBOShxGSXtlaxPyt4GMQ6T1bXQJ4hiNgGdyzftsOi6RhYuMNcYVU6SdEbWQSjODVur_aaTFQfTQ7z270qLmmP50wIh0QKZlthvsqRiA1CbTm8Oe4AsJqe39LCNU-aS8MZZayRNItZ_SsI0JMrc_UkGDoWeNZ-_975ilcYMEGa3UyvgxBg"
+      "title": "npm Malware | Latest Attacks & How to Stay Safe",
+      "url": "/go/v1/AYM-8m_gkW0uayfTMAHnz8wEzTfoKQPe8VG4g4rUgnvppKcXsICUKZBeS_z0zit9A9Km5mmJyckbZaW2udP_AencBoirIG0Y5Zg-pAXN2wHaMD30qGPPi12O8UvlW3QF2YAB1UyIzXtIUTETQXna63736TNrVaQWeV7Ewy5Vz-zmdeEOdOSgr4Oo99at5SxZjvQfhSAA"
     },
     {
-      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-      "url": "/go/v1/ASR066Q2EHmeayaASAH7azDKIIczbqJK1exEA-OrgPuwuaP88dm-iYRNy4O7N2H_yTQQrrpwCGNe74bk3D-fT7A70FGG58yZxGGiwfZy4wMktEAHLJ4jECWcpZR5-Ice6YMvJ3VxXtgwXR1p7qaViQG2VHhRFMJBovYqBML3NaM-vu2qfvC9ZKfL1FSCouOb0OspT1Ic1SwZpedmG1hW98nrjOyu6Hzgp-R4DAf-LVvkKC4vP0SCa4m0ZIPnBg"
-    },
-    {
-      "title": "14 Malicious PyPI Packages Target Crypto Developers | OX Security",
-      "url": "/go/v1/ASR066Q2EHmeayaASAH7azDKIIczbqJK1exEA-OrgSuejU4dnosb9ZKsYUeJ_mq2qpZVKjx6OuO8Krhwp2ubhYosz8BhWbYNKURtRWwYxp4juk65fpaNHIB9E7hhJ97fAk9uyv7WbsVMGW8pO1CJD-rLWnU5l97Jk0bgNRv3EfJJQ9_UT2jd0461LvTnqnq_MBVQ1vbOdGGxU9Z_Km-oJ657nO-duOrQ8CJ1-tGSAJTg6Y2QZpvMrYeOmxBgeKFt51Q6SxiB0x0KtDxWzwtSHAG4Utdp2y586FOZ8_9FVq7ir-YK77awZQo"
-    },
-    {
-      "title": "Microsoft\u2019s Agent Framework PyPI package compromised to steal credentials",
-      "url": "/go/v1/ASR066Q2EHmeayaASAH7azDKIIczbqJK1exEA-OrgiTo-vaarMv_0_1iVVX6Z0w1sF2w5TiWqu3k0X5Mzpvtu3rvKkavgONOsdmVHfSh34lggwtBh44ZcLgX1EGV9kI8YQ18nXSCGbVvWuEbRzQi8OCSyeT1pb7AuI8Yb9lSGwwJFEEzpcV8To5r2qEmFES9VNpmdRTY4heiAiOIFsXW05Kmcx61C90u_knGoGKvBbu5jJXq89G-tXdQeGCkr9qs9NVH-8mqkOHyc7cxb0GO7Vm14XCt-IeW3D9i_uZ4w27tXOfA83KplNYJAg"
+      "title": "npm Supply Chain Attacks and How to Defend Your Dependencies",
+      "url": "/go/v1/AYM-8m_gkW0uayfTMAHnz8wEzTfoKQPe8VG4g4rUg3VmBaVHlxXyl1ScMOhV7PjK8JqBiB8lob4xRWppDqsbAut3uLaWSbmfAapNIdvew5fAYeuCweLoFjs8NVCHoGckyyh-5l_za3YnBwKa6TO4TzmkFPV_HO4bp0rlNo83kes_GeF1xDo21z17StPUJWCZgQynOWmk0glW4-juAIZLxhUQJ5ID"
     },
     {
       "title": "Attackers Compromise Microsoft's Agent Framework PyPI Package to Steal Cloud Credentials",
-      "url": "/go/v1/ASR066Q2EHmeayaASAH7azDKIIczbqJK1exEA-Org09hFxVw52qC6IF8CswcYhxjsVSXX74IBQuUp44ybgo1tNmvv2cQcfuQ4qrowJXhC1z9ykvrrEbMB3bcFTf-GIIoweVQAtTRda11hVdr7ixywHYMaaCiWmWWfLo588ItZmlr-vxD9iMjgMKr4yrm_6Ldqs7I-xDt62zYo47NXxTSOWcVzRhewtA-4e_eNMEMcJUNEmpjiYQ-3JbHsymnSgE"
+      "url": "/go/v1/ATjyryzYA2JNayfTMAHGiM51CGUu4fxrEjZWEqf-gPznvaEOkrLeH6AdKmi8aBDTZluEMNZA6ksuFJi2i6vEbP-budQXBoqi6Q5YLpxXICDOQDk3wxCMS36jfuaKYsodTVjNMKXB53UKP5rhnZg5KIpvJ1ssebVgKbRndYjo78Q4CDZKyqYgsupWARmwS3UwlXyF4S4EesRy8rJVQ6R7CPfBDBafg-6Pn6i-0QOQDb96X3ntgEHDQeIbPpjDIwI"
+    },
+    {
+      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+      "url": "/go/v1/ATjyryzYA2JNayfTMAHGiM51CGUu4fxrEjZWEqf-gYLr5M_MMlt9roJWmaXUkKjfmyYxoAaZvLYtYcSvq_RYQUk5754SFEiaZgndrCLZ9jJBQnR1-S2crkLpyyoD3lfxAOXXGIRTOw_NFmrIW0KESn-DLzb4UP0TrHbItdHB77JiE83qGsmbnP2-q9IU1FTbxgr13XQhhdlYD2NGv3HU2CUwx_S8up0VKjQgAYY95yRkAA_FrDzuM9jt0rwrDA"
+    },
+    {
+      "title": "14 Malicious PyPI Packages Target Crypto Developers | OX Security",
+      "url": "/go/v1/ATjyryzYA2JNayfTMAHGiM51CGUu4fxrEjZWEqf-gmxd-0LJsXzYPmzoJApmPcXtMOCISYggW9JYpl1wcF7kSydCyfRzpdaDyg91gBPvLtksmrfOiFImZ51fqaTjl4iaLYSNxqJLl1tiGEfZr7F7D-rRIetMX2F6ZdegIADmPn7GyC5ULA4ILHVRUWe3ZzWYaFrbezpEu_nJFo-GeMlru9fD8hhXF89JUHl8REv8Hm2_9LVPmY6_dv3nu8ZH7-ej1MCHbiOGN4OkYtIidKyY9FGzDZJvZBIY_MrnEPs5ox0YBcFAVScYSwA"
+    },
+    {
+      "title": "Cybercriminals compromise Microsoft's Agent Framework PyPI package to steal credentials - Neowin",
+      "url": "/go/v1/ATjyryzYA2JNayfTMAHGiM51CGUu4fxrEjZWEqf-g9oLcCPnEBWtyGG9EDvV4jdQDMpiTnfXpTKnhXATX_pNyG2ECtHWQO2-htZmLC243CM8_sQJje8bMmWaA0oBIUbIQ05HE2AELEqUDbCnZF2uZ6kmbAeXxXd8LDx5Rdysrm10XuDFmu3VYpynFD7mZ5_y1QOqt33WRAhVAIJx2OD-niD8V1msjO5pxip6vCoAg9zusbK6C6IwFUQxFEgUexyu1cX20-pwURAEjIu-jg7rFChkLajEAVOy-NexFPCDgzHb63R37gM"
     }
   ]
 }
