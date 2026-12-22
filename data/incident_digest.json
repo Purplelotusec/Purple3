@@ -1,28 +1,40 @@
 {
-  "generated_at": "2026-12-21T16:47:24.035284+00:00",
+  "generated_at": "2026-12-22T14:55:11.922991+00:00",
   "model": "llama3.2:3b",
   "search_backend": "DuckDuckGo via duckduckgo-search (open source, no API key)",
-  "digest_markdown": "Here is a summary of the article:\n\n**Attack Overview**\n\n* An attacker compromised the open-source Bex deployment platform repository (bex-co/bex) in a sophisticated supply chain attack.\n* The attack executed across three generations over approximately two and a half hours.\n* The attacker injected credential-harvesting hooks into four CI scripts and patched the project's own log redactor to allow secrets through.\n\n**Attack Details**\n\n* The attack used two identities: the maintainer's GitHub account and the organization's GitHub App, bex-co[bot].\n* The second stage printed gzip-compressed, Base64-encoded secrets into public build logs and changed the redaction filter to let them through, defeating GitHub's secret masking.\n* The exposed material included cloud API tokens, SSH keys, OpenBao root and unseal material, backup keys, Terraform state credentials, OIDC client secrets, and Kubernetes Secrets.\n* The attack required no traditional outbound network connection, making it difficult to detect using traditional egress controls.\n\n**Key Takeaways**\n\n* The attack highlights the importance of protecting secrets in CI/CD pipelines and the need for more robust security measures.\n* The use of public GitHub Actions logs as an exfiltration channel demonstrates the creativity of attackers in exploiting trusted workflow contexts.\n* The attack emphasizes the need for organizations to regularly review and update their security postures, particularly in the context of cloud-native deployments.\n\n**Recommendations**\n\n* Regularly review and update security postures, particularly in the context of cloud-native deployments.\n* Implement robust security measures to protect secrets in CI/CD pipelines.\n* Use secure identity management practices to prevent unauthorized access to sensitive data.\n* Monitor public GitHub Actions logs for suspicious activity and implement measures to detect and respond to potential security incidents.",
+  "digest_markdown": "Here's a summary of the article:\n\n**Malicious PyPI Packages: DevGating**\n\n* Eight malicious packages were found on PyPI, a package repository for Python, which can be used to deliver malware to systems.\n* The packages are designed to evade detection by traditional security controls, such as static analysis, sandboxing, and functional testing.\n* The malicious code is split across two packages from different PyPI accounts, making it difficult to detect using per-package analysis.\n\n**How the Malware Works**\n\n* The malware uses a technique called DevGating, where the payload is loaded only when a specific dependency is already loaded in the process.\n* The payload is hidden in a configuration file within the \"mailreader\" package, which is a legitimate package that parses messages.\n* The code that loads the payload is located in the \"confext\" package, which is uploaded from a different PyPI account.\n* When the targeted module from \"requests\" is already loaded in the Python process, the hidden payload decrypts and executes.\n\n**Evasion Techniques**\n\n* The malware uses eight evasion layers, each aimed at a different security control, including:\n\t+ Defeating manual and AI-assisted code review and typosquat detection.\n\t+ Defeating sandbox detonation and functional testing.\n\t+ Using hardcoded Gmail credentials to log into the SMTP server.\n\t+ Establishing a persistent, encrypted, bidirectional tunnel using WebSocket over SSL.\n\n**Related Findings**\n\n* A related report by Socket discovered seven malicious packages on PyPI, which used Gmail's SMTP servers and WebSockets for data exfiltration and remote command execution.\n* The packages impersonated the legitimate \"Coffin\" package, which integrates Jinja2 templates into Django projects.\n* The malware enabled covert remote access and data exfiltration through Gmail, and could forward traffic from the compromised host to the local system, access internal admin panels and APIs, and exfiltrate emails.\n\n**Recommendations**\n\n* If you have installed any of the malicious packages, remove them immediately and rotate any affected keys and credentials.\n* Keep your systems and dependencies up to date to prevent exploitation of known vulnerabilities.\n* Use a reputable package repository and follow best practices for package management to minimize the risk of malware infection.",
   "sources": [
     {
-      "title": "Thousands of Node Developers Compromised by Malware in ...",
-      "url": "https://dailysecurityreview.com/security-spotlight/thousands-of-node-developers-compromised-by-malware-in-popular-npm-packages/"
+      "title": "Gemini CLI & Open-Source CI Supply-Chain Attack via Unmerged Pull Requests (Dec 2026)",
+      "url": "/go/v1/AUXlmjlKD4QPayqOzAExmQhleFGcWSMllneVLLKXgAD_sELZWHnyaFlCoS9ob57wDzS7r6Iga18AYtAy4gXBqGJkUHtY2kNnvJEOj8kj4ZjA3w_jZilsb_KtLMO2bNaEhkC4I4Nd89riSSwS_uESqsiNTkIq-eBH8NnY9UTqK1ZZLxYKWWpYYbk49Xni9qAMG5yGXx1q131Ru1DQE6jelGcvuvIk97ltQ-WF5HY55NvdQbBs5ntcYeNjkbBedzgO5wMzHM0xO8rlqbIXzVC_CINHtRceIxS5yo3wxLtQsqmYCw"
     },
     {
-      "title": "What 5,400 Malicious npm Packages Reveal about Software ...",
-      "url": "https://www.databricks.com/blog/what-5400-malicious-npm-packages-reveal-about-software-supply-chain-risk-2026"
+      "title": "2026 Supply Chain Attacks: Axios npm, Log4j & OSS Recap",
+      "url": "/go/v1/AUXlmjlKD4QPayqOzAExmQhleFGcWSMllneVLLKXgfP5t2A4g5Ruw32H111hKW_xO7kHhfIhhJ_oSt6kcf2QVMdMGSdircfuTFz5MoFFyw04gTxU8JXsuMgKCOMjtHHun4AWr68PbkkCpHVxJnKdhLjkQDRBMeCL5sBYyGZgWqL4KYmxYHRfLLg2JEgPE0ZlzNJ4owefLgTGScTVs9TuYlhrVSosavsUDg"
     },
     {
-      "title": "Malicious npm Packages Hide CryBound RAT in SVG File to Steal ...",
-      "url": "https://cybersecuritynews.com/crybound-rat/"
+      "title": "Supply chain attack compromises Bex open-source platform | MSSP Alert",
+      "url": "/go/v1/AUXlmjlKD4QPayqOzAExmQhleFGcWSMllneVLLKXhIyDJJOm1MHZLBVWgL7NnUn4AV6N7jDxblw0QZAEFrhtbrkRTIsTUwkVtiOIW1qEWrSQedd9Syr2mUfDsz-jcJf3AmecKGxGfjl-Ox6nP5IVJRQQVBOfXUs5w6TKuWEKC6F14RZv0BEOUilXfPg5UQLjlZdrJlW9mKXyErSKmxIydZQ1V-qO_rMLiZNbnWGJbybWsQLtm9iir0xJROO_2H953O4hqpYe1xYk-ws"
     },
     {
-      "title": "Hundreds of NPM Packages Compromised in Self-Replicating ...",
-      "url": "https://dailysecurityreview.com/cyber-security/hundreds-of-npm-packages-compromised-in-self-replicating-supply-chain-attack/"
+      "title": "Software Supply Chain Attack Statistics 2027: 2026 Baseline",
+      "url": "/go/v1/AUXlmjlKD4QPayqOzAExmQhleFGcWSMllneVLLKXhQ1sSaMAMFwKSmsiJfvl41WFzEpiwpnjxpu-sDQgpbW0yP6ESVwHS_hkEC3eWRzOvnlRC_S1job4csbYaidPPDpivwCBMnPuI7h1GHr5aqG2i4n56swzFzR2Bq6PWGF2Zlgbo_7lbJAQldT7lHDyP-52Vgl2d_kdgO283qa6v2_6bowCZ5-QcM5iZFCthiX2ytQaDA"
     },
     {
-      "title": "Investigate Malicious Traffic - Detect Threats In Real Time",
-      "url": "https://www.bing.com/aclick?ld=e8b7wW2awWSJZb1IptSCUQazVUCUy-GWupkSXxFAdCamLWYVO8LlGa0lUVoD6oQPn7Z7Mypzk2CkKL6jv5RzaAqbUAEMQAQRqwbx0e81vkRvzbbF5lVvZLSWJi44daVCSciV_s6BSrPDFXQn4YyKAfQ5sLR6GUcDTURSF4XO7SfR5AjSmjhADlMI68TQ59sUWSTvm2Ng&u=aHR0cHMlM2ElMmYlMmZtb25pdG9yLmx1bmlvLmFpJTJmdjMuMCUyZnRlbXBsYXRlJTNmYWNjaWQlM2QxNjg5NiUyNnVybGRlY29kZSUzZDElMjZrdyUzZG1hbGljaW91cyUyNTIwdHJhZmZpYyUyNm10JTNkcCUyNm53JTNkbyUyNmNwbiUzZDQyODMyOTI0MCUyNmRldmklM2RjJTI2ZGV2bSUzZCUyNmxvY3AlM2Q2NzM5MyUyNmxvY2klM2QlMjZwbCUzZCUyNmNyJTNkJTI2YWRwJTNkJTI2c2FkdCUzZCUyNnVybCUzZGh0dHBzJTI1M0ElMjUyRiUyNTJGd3d3LmRhdGFkb2docS5jb20lMjUyRmRnJTI1MkZzZWN1cml0eSUyNTJGZGV0ZWN0LW1hbGljaW91cy10cmFmZmljLXNvdXJjZXMlMjUyRiUyNTNGdXRtX3NvdXJjZSUyNTNEYmluZyUyNTI2dXRtX21lZGl1bSUyNTNEcGFpZC1zZWFyY2glMjUyNnV0bV9jYW1wYWlnbiUyNTNEZGctc2VjdXJpdHktY2xvdWRzaWVtLW5hLWVuLW1hbGljaW91cy10cmFmZmljLXNvdXJjZXMlMjUyNnV0bV9rZXl3b3JkJTI1M0RtYWxpY2lvdXMlMjUyNTIwdHJhZmZpYyUyNTI2dXRtX21hdGNodHlwZSUyNTNEcCUyNTI2aWdhYWclMjUzRDEzMDI5MjE2NDk1MTcwOTUlMjUyNmlnYWF0JTI1M0QlMjUyNmlnYWNtJTI1M0Q0MjgzMjkyNDAlMjUyNmlnYWNyJTI1M0QlMjUyNmlnYWt3JTI1M0RtYWxpY2lvdXMlMjUyNTIwdHJhZmZpYyUyNTI2aWdhbXQlMjUzRHAlMjUyNmlnYW50JTI1M0RvJTI1MjZ1dG1fY2FtcGFpZ25pZCUyNTNENDI4MzI5MjQwJTI1MjZ1dG1fYWRncm91cGlkJTI1M0QxMzAyOTIxNjQ5NTE3MDk1JTI2bXNjbGtpZCUzZDY5ODRhMzcxODU4NjE1YzNkNzNmYzg1OGQyMjRhYzYw&rlid=6984a371858615c3d73fc858d224ac60"
+      "title": "What 5,400 Malicious npm Packages Reveal about Software Supply Chain Risk in 2026 | Databricks Blog",
+      "url": "/go/v1/AYkBRCByS34NayqOzAGxKabl7UAbTbR7ags2z3eIgEzObwOtL233rIBbLhvEHxcegtzYB-iSKVoexSh4R_eDbjBAI6FHI7JN4aoufTG2HFLQ_J4y9x3U0kKbp5DoNU-Yc7WqoU18OXT1h_TFYkT_MZAg0bmqJoMzQUgO-mYHHHbeUNS9MuoCm89occniIZ7JDrD0GZLQioCFaBz-8ilgAiM_6mTFI2JqvXX1c9B79c2GGfEd9UqieC947ozl99QN4PjTeJuyShCr37DRZJwmgj2RGZsTjhQ_xQVyrUYVBgw"
+    },
+    {
+      "title": "npm Supply Chain Attacks in 2026: What Happened and the Settings That Would Have Helped - DEV Community",
+      "url": "/go/v1/AYkBRCByS34NayqOzAGxKabl7UAbTbR7ags2z3eIgRlXLG5gmJYFnWZX3icHLRoeaZ6E5fRd8NUDTrQZNWMd5q8fzgNQ4nL5do1UFGoYdAB4BPJvc6mLq9bgs4bBESJ7NCc9UCIaFEG1Q6tcxUV5FjEIGYMYMdJpXHFZqV4AO-pQE2YZo_klKvNoAGaHwqtjWyVpP-B6fW2fSzoZoOe9Y3T1K5d0UHPjAgzzQyGE9BroKMGoP_oN-LKhohwcG-N6_E0vii0tPCRAUXbMJoH2aY1aWtvCORMQjLY1257UBTcx0nVJdZ9viSXRAA"
+    },
+    {
+      "title": "npm: 11 Malicious Packages Disclosed in 9-Minute Critical Burst \u00b7 VYPR",
+      "url": "/go/v1/AYkBRCByS34NayqOzAGxKabl7UAbTbR7ags2z3eIgqhISUABa-ecMF3ZHHFTmus8Di8pCMlWizAkyUy299K_cjF6DgNmBMX6tj_EhYNcMZMKI-kcU_ZB4cE5uqGAhWxZzYnc7qGPhhHWaIHthkUHcPVlZfUyCIZGS8OdCFMW3HBczQkomJ-I5WArIUm8xpiFC45Wv72SVcxRpwd-nQZ4M_b6PT8bNeTJXtI6QtO-LgTsrcY0a3uu1-vNZstHKRHmTSOVgiqaIShCMeufbXJ4ABwhCw"
+    },
+    {
+      "title": "npm Malware | Latest Attacks & How to Stay Safe",
+      "url": "/go/v1/AYkBRCByS34NayqOzAGxKabl7UAbTbR7ags2z3eIgyBVhINkZJGjMdg-26iaL0yZDo9j9HYfDPBqP_v85q96dzMjOcWImTNQgmpwNjg-7iM8Boq47cYqRH8L0Ek9n_VuLuiszNhO_rTUGNBXebUK8cWRHfAkuVBlmPSjq5ROuSrv4Yx9X6Pyjn4yuRiv8MvbIa7WSVIF"
     },
     {
       "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to ...",
@@ -37,20 +49,8 @@
       "url": "https://www.island.io/blog/devgating-the-pypi-malware-that-stays-silent-until-it-finds-a-developer"
     },
     {
-      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public ...",
-      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html"
-    },
-    {
-      "title": "Bex Supply Chain Attack Exfiltrates Cloud and Kubernetes ...",
-      "url": "https://socket.dev/blog/bex-compromise"
-    },
-    {
-      "title": "Bex Supply Chain Attack 2026: GitHub Actions Log Exfiltration ...",
-      "url": "https://aviatrix.ai/threat-research-center/bex-supply-chain-attack-dumps-production-secrets-github-actions-logs-2026/"
-    },
-    {
-      "title": "Bex Supply Chain Attack 2026: Secrets in Public CI Logs",
-      "url": "https://nhimg.org/bex-supply-chain-attack-2026-secrets-public-actions-logs"
+      "title": "Malicious PyPI Packages Exploit Gmail and WebSockets to ...",
+      "url": "https://dailysecurityreview.com/security-spotlight/malicious-pypi-packages-exploit-gmail-and-websockets-to-hijack-systems/"
     }
   ]
 }
