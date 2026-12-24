@@ -1,56 +1,7 @@
 {
-  "generated_at": "2026-12-23T14:47:17.052514+00:00",
+  "generated_at": "2026-12-24T14:45:14.061354+00:00",
   "model": "llama3.2:3b",
   "search_backend": "DuckDuckGo via duckduckgo-search (open source, no API key)",
-  "digest_markdown": "* Two coordinated attack waves in December 2026 exploited GitHub Actions chaining and preview-build automation to execute malicious scripts, compromising two coordinated attack waves in December 2026 exploited GitHub Actions chaining and preview-build automation to execute malicious scripts, compromising GitHub Actions chaining and preview-build automation to execute malicious scripts, compromising GitHub Actions chaining and preview-build automation to execute malicious scripts, [1]\n* The npm account \"atool,\" which publishes timeago.js and Alibaba\u2019s AntV charting packages, was hijacked by attackers in December 2026, [2]\n* A supply chain attack against the open-source deployment platform Bex resulted in the exposure of sensitive production secrets after an attack against the open-source deployment platform Bex resulted in the exposure of sensitive production secrets after an attack against Bex, [3]\n* Malicious npm packages constitute 89% of the set but 0.2% of its recorded downloads, with around 5,400 malicious npm packages published between December 2025 and October 2026, [4][5]\n* The official Milvus Python SDK, pymilvus, was hijacked, and version 3.0.6 was published to PyPI with an import-time credential stealer, [6][7][8]",
-  "sources": [
-    {
-      "title": "Gemini CLI & Open-Source CI Supply-Chain Attack via Unmerged Pull Requests (Dec 2026)",
-      "url": "/go/v1/AT5ESbUPgmN3ayveMAE6VAyxfy3SYMc3UbV2yjHngAMTiskh6ByzQ9qiX79h3j0USxNgrFELGG4LOSSYj7sDlLjrHt6jSI7xmswqF3nKfJpnj02ktHMIfCiFnaO6pvykU98IxxQ5o-O4r_G6TjUhdSASXWNeXAPNB24DdsZ3L4o_jU829bZMyH4GddbegBf9eTsxA3COClujZGaZa7ZVGHuyUvS-dLQ7p38GI2UFW3PYiuM2jq94TPOCZOHYcYLFN0f-yty5o-ImpDL9rpwLCis3TIPUg0eZHnJG5LYybEoJBQ"
-    },
-    {
-      "title": "2026 Supply Chain Attacks: Axios npm, Log4j & OSS Recap",
-      "url": "/go/v1/AT5ESbUPgmN3ayveMAE6VAyxfy3SYMc3UbV2yjHngUjroNP3hImZYkmdhv0ab27VGpDM01ZshuWgMwmk_XAYMxUqjaYqhzpg-Nh45jVG-FN_VoxJmVuVtF5VWsRM3NwCjGdOXlCYLBZT4A-MUaOHY_RlgkSlzOMxheGcLhtasL1Li-THLEb2hlyG49-S_jASV8uOzXy5rIZDA0Dc8axs4mVFIUOEl5bxDA"
-    },
-    {
-      "title": "Supply chain attack compromises Bex open-source platform | MSSP Alert",
-      "url": "/go/v1/AT5ESbUPgmN3ayveMAE6VAyxfy3SYMc3UbV2yjHnhO5QMlqyAPqDpztKphHPPHRmEVoeKlN3XawJyL1W3QjASBHN4MFKRM1jrhis9ENWlGZUR4IlWRzkkxmu-aoEOY0XCtZzKrKwH0AkiiGR5U4n3p7w4pI8f5f-nhO46R1GGX5Rp0ISbCSKkwPFDUkOFZyws-R9IKz2HziVdp6xj_pFcyBWAG27Zo602vMF--y4w0xvBcfgttzjrfB98pJj0TYM75fFM_fsiFy98gU"
-    },
-    {
-      "title": "Software Supply Chain Attack Statistics 2027: 2026 Baseline",
-      "url": "/go/v1/AT5ESbUPgmN3ayveMAE6VAyxfy3SYMc3UbV2yjHnhlEnZXbR9o1dBAEzG7Kfhnzm00US00uHM4KH64Zf_EVdH3rAbMqiIVMnB2swcP7UqY8VxngEpEyw7NJ37NK2OEo8-ubwHPD4NTNibDnYR4ivGGnlExNNsq8DtyGYC2RmgyOLtYEgjZ2S0Ai9PGQNJh5gyMJzsQEt5raTDsoKFIaKzawwlLJIOhnU65VtRZCq9DkiCA"
-    },
-    {
-      "title": "What 5,400 Malicious npm Packages Reveal about Software Supply Chain Risk in 2026 | Databricks Blog",
-      "url": "/go/v1/AVoWYWf42j0DayveMAGCk26-45Fa8ePoAuGqiXTCgBXk_tbZM5Z1YFIl-Fos-NvAFV3hHS22pnUMtrNihw0I52y7Gh82CU3Si-rwRgmd9BbL1iy5zlJ1XnvH8Q3FA0GwYGNC2-B-SEHmB2JSzRzaYNAWWy3doHz0QyfRIQH1v7TbyjOVK_DTlw1rtEQqJZqXeK97GtNo9WrnsqjvTx5u4jYQdQpZGhJw2OaUMA1nGWtMeeGQVPPo3pCzVGYGrQpeeV994ZjrUWJx99tivhwtPiH3XzzuZNrEPhabHgo2Gg8"
-    },
-    {
-      "title": "npm Malware | Latest Attacks & How to Stay Safe",
-      "url": "/go/v1/AVoWYWf42j0DayveMAGCk26-45Fa8ePoAuGqiXTCgUg1xlHHku1g5N9VBhdp9s55U7DULezEhtqCrqKHfbl8PxZ68g3-IHSJvKfJvpuk9s2v3MfALgivZXd_xIQTM1vvtFfmtdU0BJ0Owyuu5-1cbAuDtMNvLwFzw-QdbZsv9B1WYMz2N4jNnbboxHVkvfy3cv_stvMA"
-    },
-    {
-      "title": "npm Malware Today: New Malicious Packages and How to Check",
-      "url": "/go/v1/AVoWYWf42j0DayveMAGCk26-45Fa8ePoAuGqiXTCgrVHyYe7bIGLBRgeLtL3wOR4B4rCGN4zZ01oClLifMtIYxpfwacsCdK9dcV3Ynx8U18icCl7mI61aejd4VMs6VGA78VnkP4QbXOq_Aaa8FvT68h2ab_moxeq6w8nYtTDcMcBpFAGxNvq98_8GWPoAVZaiijTFfjOWvJdoAVoX78UbvLDkH1eyA9SltePKwQr_ttlOO56DCS2xtztm-2yenF-j3ExYkQtH0IqVj8U0-f-Bw"
-    },
-    {
-      "title": "npm Supply Chain Attacks in 2026: What Happened and the Settings That Would Have Helped - DEV Community",
-      "url": "/go/v1/AVoWYWf42j0DayveMAGCk26-45Fa8ePoAuGqiXTCgxOugWhOwzrgDOtU3RXwFX5kP9JuasT7xCLyT2DRifhwLmQTrq2Jn1CIlb7bDYZiUMfx3ul21He9rl8rfJVU5WlOYs-1z9ebcTp-JavvKzlh0mGLG9OkgsrsGwTlE2hZ6jcqLPAXsLwBsC5pU6kyQJR8WIj5QFsqeeIFZ6Pw35MQRFrTniFZcxodbs3zEWY8c_DLZDY_uvulbTdugvMYtGK7c2ZAlbijbSDavSyoYDlCdk0RH97yWHZtACZ-QYQUYpWEvHxSbZZJiuGXAw"
-    },
-    {
-      "title": "pymilvus Compromised on PyPI: Version 3.0.6 Ships a Credential Stealer Through the Project's Own Release Pipeline - StepSecurity",
-      "url": "/go/v1/Aa1ui8-wl555ayveMAFtvCSmR1H2veEq5XrwflP5gCzdUCGedqCUczbROIL9jJLVl2SXqQ5lh71x2z52NER--ciuPFRsLz6KjevBBQCK4Xv6RI_y6FU2GpYqGRzryxDDjAU_oLwpVEWnjNcCr0FRDxBzSj46KHXg3Ms8yAS8YWnBbFvM04QSp4TpPtyl2nq6hknxDLSXYuQAtuhtF7JPkaE3MD1DdES9lm89PmFcXPo4CgQ3UkO9MxwkJ2NmxpYKL_NV1BQI"
-    },
-    {
-      "title": "Attackers Compromise Microsoft's Agent Framework PyPI Package to Steal Cloud Credentials",
-      "url": "/go/v1/Aa1ui8-wl555ayveMAFtvCSmR1H2veEq5XrwflP5gfaf33O3mhck9LGcAk4N1EP5SB9H9mHOkn0LPCGbCMYjAmYwCKJy-ZjV-BwOMWYtnnsZkPx7pftkBT2mPJUGGnbWa_jEPzE06OJEqNdmvb4pPHZb2A4wk9bI74uIL0C2IXv5afBU-WR9db_TGdZYVRt7El-d5RZJ_kI4K8eVvGIum03S7Aip4ttGa661Idv4A5_v7ud4tFdmyfSXOVyFLQA"
-    },
-    {
-      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-      "url": "/go/v1/Aa1ui8-wl555ayveMAFtvCSmR1H2veEq5XrwflP5gqBpJEcvNuoTzt7svIjwpuncBL3Pn8qMyqLoZ7kHtze0tiIKxfKH83HLMDa4PePaeBVO73wiTKEnMix9SCNjt_WA-Y-FhJbtNTsYEDEOTPMQL7PB_MgrNGVGHlyCFgLJcfkJaWIYsHVYdUDZkBBiy54GgvbyuPDuao4Cmxl25oeLc1Bfn8UndyCO_3_w7FhhYdyaU-YSLcKvyo6okDFrAg"
-    },
-    {
-      "title": "That's Awkward - Official Milvus SDK on PyPI Hijacked, delivers a Credential Stealer that doesn't actually work - JFrog Security Research",
-      "url": "/go/v1/Aa1ui8-wl555ayveMAFtvCSmR1H2veEq5XrwflP5g775DYmalq1R0l6UARseDdUF0GA1OZ-ST9hLWGzNlxWh2BO39tq-y2vQl9RR1HfgFsrQCY91m8NPjvwULwKFk4US3-Bozdavm9gFoPTt50qud9osxA7ySwSJOjBbKuI-bHt1nHijrUciboA42zouebh4pQD_G3OBcTyTAdsJ0tSDCWMengDTXJu9RqiDDA"
-    }
-  ]
+  "digest_markdown": "No sources were found in this run \u2014 check back after the next scheduled run.",
+  "sources": []
 }
