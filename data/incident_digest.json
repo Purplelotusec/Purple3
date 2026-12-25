@@ -1,7 +1,56 @@
 {
-  "generated_at": "2026-12-24T14:45:14.061354+00:00",
+  "generated_at": "2026-12-25T14:40:16.423531+00:00",
   "model": "llama3.2:3b",
   "search_backend": "DuckDuckGo via duckduckgo-search (open source, no API key)",
-  "digest_markdown": "No sources were found in this run \u2014 check back after the next scheduled run.",
-  "sources": []
+  "digest_markdown": "Here is a bullet-digest of the article:\n\n**Malicious PyPI Packages**\n\n* An \"active and evolving\" campaign targeting PyPI has been found to use a novel technique called DevGating, which uses the victim's Python dependencies as a key to unlock the payload.\n* Eight packages have been identified as being part of this campaign, including mailreader, confext, and basic-crypt.\n* The malicious payload can collect passwords, cookies, and autofill data from 11 browsers, as well as capture Discord login tokens, two-factor authentication secrets, and backup codes.\n\n**How to Check if a PyPI Package is Malicious**\n\n* Verify the name, release history, and provenance of the package.\n* Check malware records and install wheels only with hashes.\n* Use tools like pip-audit and es-python to detect and protect against compromised packages.\n\n**Protecting Against Compromised Python Packages**\n\n* Pin every dependency with hashes.\n* Run pip-audit to detect known vulnerabilities.\n* Prefer traceable releases.\n* Protect your own packages by using Trusted Publishing and OpenID Connect.\n\n**Key Takeaways**\n\n* A compromised package is different from a malicious one, as it is often a trusted package that has been taken over by an attacker.\n* The defense against compromised packages must cover both what you install and what the installed code is allowed to do.\n* Using tools like pip-audit and es-python can help detect and protect against compromised packages.",
+  "sources": [
+    {
+      "title": "Worldwide software supply chain attacks tracker (updated daily)",
+      "url": "https://www.comparitech.com/software-supply-chain-attacks/"
+    },
+    {
+      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public ...",
+      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html"
+    },
+    {
+      "title": "Agentic offensive framework used in software supply chain ...",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
+    },
+    {
+      "title": "2026 Supply Chain Attacks: Axios npm, Log4j & OSS Recap",
+      "url": "https://securityonline.info/supply-chain-attacks-2026/"
+    },
+    {
+      "title": "Thousands of Node Developers Compromised by Malware in ...",
+      "url": "https://dailysecurityreview.com/security-spotlight/thousands-of-node-developers-compromised-by-malware-in-popular-npm-packages/"
+    },
+    {
+      "title": "Malicious npm Packages Hide CryBound RAT in SVG File to Steal ...",
+      "url": "https://cybersecuritynews.com/crybound-rat/"
+    },
+    {
+      "title": "NPM Supply Chain Attack: 175 Malicious Packages Target ...",
+      "url": "https://dailysecurityreview.com/cyber-security/application-security/npm-supply-chain-attack-175-malicious-packages-target-industrial-firms/"
+    },
+    {
+      "title": "Hackers Hide Password-Stealing Malware Inside SVG Images in ...",
+      "url": "https://cyberpress.org/npm-svgs-conceal-password-stealer/"
+    },
+    {
+      "title": "How do I check if a PyPI package is malicious? - ox.security",
+      "url": "https://www.ox.security/ox-radar/answers/pypi/how-to-check-if-a-pypi-package-is-malicious/"
+    },
+    {
+      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to ...",
+      "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html"
+    },
+    {
+      "title": "DevGating: The PyPI Malware That Stays Silent Until It Finds ...",
+      "url": "https://www.island.io/blog/devgating-the-pypi-malware-that-stays-silent-until-it-finds-a-developer"
+    },
+    {
+      "title": "How do I protect against compromised Python packages?",
+      "url": "https://dev.to/eyalsec/how-do-i-protect-against-compromised-python-packages-2229"
+    }
+  ]
 }
