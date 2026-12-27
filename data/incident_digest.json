@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-26T14:04:59.673170+00:00",
+  "generated_at": "2026-12-27T14:22:42.938812+00:00",
   "model": "llama3.2:3b",
   "search_backend": "DuckDuckGo via duckduckgo-search (open source, no API key)",
-  "digest_markdown": "Here's a summary of the article:\n\n**DevGating: A Novel Technique Used by Malicious PyPI Packages**\n\nA new campaign has been discovered that uses a novel technique called DevGating to infect Python packages hosted on PyPI. The technique involves using the victim's own Python dependencies as a key to unlock the payload.\n\n**How it works**\n\nThe malicious package is split across two packages from different PyPI accounts. The front package \"mailreader\" ships a working mail parser library, while the malicious code resides in a pickle file disguised as a configuration file within the package. The code is only loaded when a second helper package, named \"confext,\" is imported.\n\n**Evasion techniques**\n\nThe malicious package uses several evasion techniques to avoid detection, including:\n\n* Using legitimate functionality to bypass code review and typosquat checks\n* Establishing persistence by means of a .pth file that ensures it runs automatically when the interpreter starts\n* Using a remote access trojan (RAT) in an earlier wave\n\n**PyHost Cloud Attack**\n\nA separate campaign has been discovered that targets PyHost Cloud, a hosting platform for Telegram bots. The attacker publishes malicious packages to PyPI and uses PyHost Cloud's own package installation to get them running inside the platform. The campaign has resulted in over 40 malicious packages, all built for PyHost Cloud and carrying the same Telegram bot token.\n\n**Supply chain attack**\n\nA software supply chain attack has been discovered that targets the \"bex-co/bex\" repository on GitHub. The attacker plants credential-harvesting hooks in four continuous integration (CI) scripts and patches the repository's own log redactor to let the stolen data through. The attack runs in three stages over nearly two and a half hours.\n\n**Key takeaways**\n\n* PyPI packages can be used as a vector for malware infections\n* Malicious packages can use legitimate functionality to bypass detection\n* Supply chain attacks can be used to exfiltrate sensitive data\n* PyHost Cloud and other platforms can be targeted by malicious packages\n* Removing a package from PyPI does not necessarily stop the attack, as the attacker can simply create a new account and upload a new package.",
+  "digest_markdown": "The article discusses a recent campaign of malicious PyPI packages that use a novel technique called \"DevGating\" to evade detection. Here are the key points:\n\n**What is DevGating?**\n\nDevGating is a technique used by attackers to hide malicious code within legitimate Python packages. The malicious code is split across two packages, one of which is used as a \"front package\" and the other as a \"helper package\". The front package appears to be a legitimate library, while the helper package contains the malicious code.\n\n**How does it work?**\n\nThe malicious code is hidden within a pickle file disguised as a configuration file. When the front package is imported, the helper package is also imported, which loads the malicious code. The code then uses the victim's Python dependencies as a key to unlock the payload.\n\n**What is the goal of the attack?**\n\nThe end goal of the attack is to execute Python directly from memory on Linux and retrieve code from npoint.io, a one-way JSON store. The attacker also establishes persistence by means of a .pth file that ensures the malicious code runs automatically when the interpreter starts.\n\n**How to detect and prevent DevGating?**\n\nTo detect and prevent DevGating, you can:\n\n1. Use a reputable package manager that scans packages for malware.\n2. Review the PyPI page for release history, maintainers, and provenance warnings on the Security tab.\n3. Look up the package in a malicious-package database before installing it.\n4. Use a tool like `pip-compile` to manage dependencies and detect potential issues.\n5. Implement a robust security testing framework to detect and prevent DevGating.\n\n**What is being done to address the issue?**\n\nChainguard, a company that provides a secure Python package registry, has announced that it will be blocking malicious packages from being uploaded to its registry. Other companies, such as PyPI, are also taking steps to improve their security testing and scanning capabilities.\n\n**Conclusion**\n\nDevGating is a new and sophisticated technique used by attackers to evade detection. To protect yourself, it's essential to stay up-to-date with the latest security testing and scanning capabilities, and to use reputable package managers and security frameworks.",
   "sources": [
     {
-      "title": "Supply Chain Attack Statistics 2026 | Stingrai Research",
-      "url": "https://www.stingrai.io/blog/supply-chain-attack-statistics-2026"
+      "title": "Worldwide software supply chain attacks tracker (updated daily)",
+      "url": "https://www.comparitech.com/software-supply-chain-attacks/"
+    },
+    {
+      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public ...",
+      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html"
+    },
+    {
+      "title": "Agentic offensive framework used in software supply chain ...",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
     },
     {
       "title": "Supply Chain Attacks 2026: The Year in Review | CRACI",
       "url": "https://craci.com/resources/software-supply-chain-attacks-2026"
-    },
-    {
-      "title": "npm Supply Chain Attack Timeline and Defenses for 2026",
-      "url": "https://tuxcare.com/blog/npm-supply-chain-attacks/"
-    },
-    {
-      "title": "Worldwide software supply chain attacks tracker (updated daily)",
-      "url": "https://www.comparitech.com/software-supply-chain-attacks/"
     },
     {
       "title": "Thousands of Node Developers Compromised by Malware in ...",
@@ -29,8 +29,16 @@
       "url": "https://cybersecuritynews.com/crybound-rat/"
     },
     {
+      "title": "npm and PyPI Malware Database: Malicious Packages | OX.Radar",
+      "url": "https://www.ox.security/ox-radar/packages/"
+    },
+    {
       "title": "Hundreds of NPM Packages Compromised in Self-Replicating ...",
       "url": "https://dailysecurityreview.com/cyber-security/hundreds-of-npm-packages-compromised-in-self-replicating-supply-chain-attack/"
+    },
+    {
+      "title": "Secure PyPI Packages - Block Malicious PyPI Packages",
+      "url": "https://www.bing.com/aclick?ld=e8g9MhFSFhnwx0Av0EwoEQRjVUCUyEg-7hzKOsXpvbXYnaHVeQWsV1E8M8dfHbhNtu7-81LvupOYU1jiZBgFmkCaTq7DfnXDFAJlqgju-keDlI3uryAHCjDO22s7c9T2xcvG8zAsTRBhma19MhW6lOfqEJlKIUWhgnRG38FEtJWSS40dse8I9_loRimAlWEpECAHZLBxAwyv7Qi-BiG7_III_gDWU&u=aHR0cHMlM2ElMmYlMmZ3d3cuY2hhaW5ndWFyZC5kZXYlMmZwcm9kdWN0cyUyZmxpYnJhcmllcyUyZnB5dGhvbiUzZnV0bV9hZCUzZDczNjY3NjU2Mjk4MzQ4JTI2bXNjbGtpZCUzZDEyNTY2NGY0MTQyNTFiNGM5NmEyMGZjNTBhOGI0NmQxJTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkYmdfc19hbWVyX2FjcV9nZW5lcmljX2JvZiUyNnV0bV90ZXJtJTNkbWFsd2FyZSUyNTIwZnJlZSUyNTIwcHlwaSUyNTIwZGVwZW5kZW5jaWVzJTI2dXRtX2NvbnRlbnQlM2RsaWJyYXJpZXNfcHlwaQ&rlid=125664f414251b4c96a20fc50a8b46d1"
     },
     {
       "title": "Malicious PyPI Packages Now Stay Hidden Until a Common ...",
@@ -43,14 +51,6 @@
     {
       "title": "How do I check if a PyPI package is malicious? - ox.security",
       "url": "https://www.ox.security/ox-radar/answers/pypi/how-to-check-if-a-pypi-package-is-malicious/"
-    },
-    {
-      "title": "PyHost Cloud Attack: 40+ Malicious PyPI Packages | OX Security",
-      "url": "https://www.ox.security/blog/pyhost-cloud-attack-malicious-pypi-packages/"
-    },
-    {
-      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public ...",
-      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html"
     }
   ]
 }
