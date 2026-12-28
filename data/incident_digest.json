@@ -1,56 +1,7 @@
 {
-  "generated_at": "2026-12-27T14:22:42.938812+00:00",
+  "generated_at": "2026-12-28T17:37:42.058323+00:00",
   "model": "llama3.2:3b",
   "search_backend": "DuckDuckGo via duckduckgo-search (open source, no API key)",
-  "digest_markdown": "The article discusses a recent campaign of malicious PyPI packages that use a novel technique called \"DevGating\" to evade detection. Here are the key points:\n\n**What is DevGating?**\n\nDevGating is a technique used by attackers to hide malicious code within legitimate Python packages. The malicious code is split across two packages, one of which is used as a \"front package\" and the other as a \"helper package\". The front package appears to be a legitimate library, while the helper package contains the malicious code.\n\n**How does it work?**\n\nThe malicious code is hidden within a pickle file disguised as a configuration file. When the front package is imported, the helper package is also imported, which loads the malicious code. The code then uses the victim's Python dependencies as a key to unlock the payload.\n\n**What is the goal of the attack?**\n\nThe end goal of the attack is to execute Python directly from memory on Linux and retrieve code from npoint.io, a one-way JSON store. The attacker also establishes persistence by means of a .pth file that ensures the malicious code runs automatically when the interpreter starts.\n\n**How to detect and prevent DevGating?**\n\nTo detect and prevent DevGating, you can:\n\n1. Use a reputable package manager that scans packages for malware.\n2. Review the PyPI page for release history, maintainers, and provenance warnings on the Security tab.\n3. Look up the package in a malicious-package database before installing it.\n4. Use a tool like `pip-compile` to manage dependencies and detect potential issues.\n5. Implement a robust security testing framework to detect and prevent DevGating.\n\n**What is being done to address the issue?**\n\nChainguard, a company that provides a secure Python package registry, has announced that it will be blocking malicious packages from being uploaded to its registry. Other companies, such as PyPI, are also taking steps to improve their security testing and scanning capabilities.\n\n**Conclusion**\n\nDevGating is a new and sophisticated technique used by attackers to evade detection. To protect yourself, it's essential to stay up-to-date with the latest security testing and scanning capabilities, and to use reputable package managers and security frameworks.",
-  "sources": [
-    {
-      "title": "Worldwide software supply chain attacks tracker (updated daily)",
-      "url": "https://www.comparitech.com/software-supply-chain-attacks/"
-    },
-    {
-      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public ...",
-      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html"
-    },
-    {
-      "title": "Agentic offensive framework used in software supply chain ...",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
-    },
-    {
-      "title": "Supply Chain Attacks 2026: The Year in Review | CRACI",
-      "url": "https://craci.com/resources/software-supply-chain-attacks-2026"
-    },
-    {
-      "title": "Thousands of Node Developers Compromised by Malware in ...",
-      "url": "https://dailysecurityreview.com/security-spotlight/thousands-of-node-developers-compromised-by-malware-in-popular-npm-packages/"
-    },
-    {
-      "title": "Malicious npm Packages Hide CryBound RAT in SVG File to Steal ...",
-      "url": "https://cybersecuritynews.com/crybound-rat/"
-    },
-    {
-      "title": "npm and PyPI Malware Database: Malicious Packages | OX.Radar",
-      "url": "https://www.ox.security/ox-radar/packages/"
-    },
-    {
-      "title": "Hundreds of NPM Packages Compromised in Self-Replicating ...",
-      "url": "https://dailysecurityreview.com/cyber-security/hundreds-of-npm-packages-compromised-in-self-replicating-supply-chain-attack/"
-    },
-    {
-      "title": "Secure PyPI Packages - Block Malicious PyPI Packages",
-      "url": "https://www.bing.com/aclick?ld=e8g9MhFSFhnwx0Av0EwoEQRjVUCUyEg-7hzKOsXpvbXYnaHVeQWsV1E8M8dfHbhNtu7-81LvupOYU1jiZBgFmkCaTq7DfnXDFAJlqgju-keDlI3uryAHCjDO22s7c9T2xcvG8zAsTRBhma19MhW6lOfqEJlKIUWhgnRG38FEtJWSS40dse8I9_loRimAlWEpECAHZLBxAwyv7Qi-BiG7_III_gDWU&u=aHR0cHMlM2ElMmYlMmZ3d3cuY2hhaW5ndWFyZC5kZXYlMmZwcm9kdWN0cyUyZmxpYnJhcmllcyUyZnB5dGhvbiUzZnV0bV9hZCUzZDczNjY3NjU2Mjk4MzQ4JTI2bXNjbGtpZCUzZDEyNTY2NGY0MTQyNTFiNGM5NmEyMGZjNTBhOGI0NmQxJTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkYmdfc19hbWVyX2FjcV9nZW5lcmljX2JvZiUyNnV0bV90ZXJtJTNkbWFsd2FyZSUyNTIwZnJlZSUyNTIwcHlwaSUyNTIwZGVwZW5kZW5jaWVzJTI2dXRtX2NvbnRlbnQlM2RsaWJyYXJpZXNfcHlwaQ&rlid=125664f414251b4c96a20fc50a8b46d1"
-    },
-    {
-      "title": "Malicious PyPI Packages Now Stay Hidden Until a Common ...",
-      "url": "https://thehackernews.com/expert-insights/2026/12/malicious-pypi-packages-now-stay-hidden.html"
-    },
-    {
-      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to ...",
-      "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html"
-    },
-    {
-      "title": "How do I check if a PyPI package is malicious? - ox.security",
-      "url": "https://www.ox.security/ox-radar/answers/pypi/how-to-check-if-a-pypi-package-is-malicious/"
-    }
-  ]
+  "digest_markdown": "No sources were found in this run \u2014 check back after the next scheduled run.",
+  "sources": []
 }
