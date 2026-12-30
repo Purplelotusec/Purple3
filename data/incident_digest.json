@@ -1,56 +1,52 @@
 {
-  "generated_at": "2026-12-29T15:44:50.889961+00:00",
+  "generated_at": "2026-12-30T14:59:30.782204+00:00",
   "model": "llama3.2:3b",
   "search_backend": "DuckDuckGo via duckduckgo-search (open source, no API key)",
-  "digest_markdown": "The article discusses a recent attack on the Python Package Index (PyPI) that used a novel technique called DevGating to infect packages. Here's a summary of the attack:\n\n**Attack Overview**\n\nThe attack, dubbed DevGating, targeted eight packages on PyPI, including mailreader, confext, and basic-crypt. The attacker used a technique called keying, where the malicious payload was encrypted with a key that was derived from the victim's own Python dependencies.\n\n**How the Attack Works**\n\nThe attack works as follows:\n\n1. The attacker releases a package on PyPI that appears to be a legitimate utility.\n2. The package is paired with a second package from a different account that contains the malicious code.\n3. The malicious code is only decrypted and executed when the victim's Python process has already loaded a specific dependency, such as requests.\n4. The malicious code then pulls a second stage from a JSON storage service, npoint.io, which contains the final payload.\n5. The payload is executed directly from memory on Linux, and a .pth file is created to ensure it runs automatically when the interpreter starts.\n\n**Evasion Techniques**\n\nThe attacker used eight evasion layers to avoid detection, each aimed at a different security control:\n\n1. Manual and AI-assisted code review and typosquat detection\n2. Static analysis of the packages\n3. Sandbox detonation\n4. Functional testing\n5. Dynamic analysis of the dependency graph\n6. Using a legitimate-looking package name\n7. Low download counts to avoid attention\n8. Loading a configuration at import time\n\n**Consequences**\n\nThe attack highlights the need for improved security controls and detection mechanisms for PyPI packages. It also shows that attackers are becoming increasingly sophisticated in their techniques, using novel methods to evade detection.\n\n**Recommendations**\n\nTo check if a PyPI package is malicious, confirm that its name matches the project you meant, review its PyPI page for release history, maintainers, and provenance warnings on the Security tab, and look it up in a malicious-package database before installing it.\n\nTo prevent similar attacks, consider the following:\n\n* Use a reputable package manager that includes security features, such as PyPI's built-in security checks.\n* Regularly update and patch your dependencies to prevent exploitation of known vulnerabilities.\n* Use a secure configuration management system to manage your dependencies and avoid loading malicious code.\n* Implement a robust security testing framework to detect and prevent attacks like DevGating.",
+  "digest_markdown": "Here's a summary of the article:\n\n**GitHub Supply Chain Attack**\n\n* A malicious commit was made to the \"tj-actions\" repository, which is used by approximately 23,000 repositories.\n* The commit dumped CI/CD secrets from the Runner Worker process into the repositories of projects using the action.\n* The attack was carried out by a malicious commit made on March 14, 2025, at 4:00 PM UTC.\n* The vulnerability was exploited by compromising a GitHub Personal Access Token (PAT) belonging to a bot, @tj-actions-bot, with privileged repository access.\n* GitHub responded swiftly, removing the compromised action and restoring the repository.\n* A CVE ID, CVE-2025-30066, has been assigned to track this incident.\n\n**Bex Supply Chain Attack**\n\n* A software supply chain attack targeted the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs.\n* The attack was carried out by modifying the repository's workflows to dump production credentials and Kubernetes Secrets into public GitHub Actions logs.\n* The malicious commits were made in three stages over nearly two and a half hours.\n* The attack was carried out by a malicious commit made to the repository \"plant credential-harvesting hooks in four continuous integration (CI) scripts and patch the repository's own log redactor to let the stolen data through \u2014 converting its public GitHub Actions build logs into an exfiltration channel that requires no outbound network connection.\"\n* GitHub has confirmed that some of its enterprise customers had supplied to the company, but no data hosted within customer enterprises, organizations, or repositories was impacted.\n\n**GitHub Security Incident**\n\n* A May 2026 GitHub security incident exposed information that some of its enterprise customers had supplied to the company.\n* The theft is now put at about 4,300 internal repositories, around 500 more than first reported.\n* The affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review.\n* The incident was caused by a malicious release of a widely used third-party Visual Code extension, Nx Console (nrwl.angular-console v18.95.0), which stole a GitHub CLI OAuth token from a GitHub employee's laptop.\n* The attack was assessed as limited to the exfiltration of GitHub-internal repositories and querying the internal GitHub API and Slack workspace for secrets.",
   "sources": [
     {
-      "title": "Worldwide software supply chain attacks tracker (updated daily)",
-      "url": "https://www.comparitech.com/software-supply-chain-attacks/"
-    },
-    {
-      "title": "Supply Chain Attack Statistics 2026 | Stingrai Research",
-      "url": "https://www.stingrai.io/blog/supply-chain-attack-statistics-2026"
-    },
-    {
-      "title": "Supply Chain Attack Examples: 2026 Incidents and Lessons ...",
-      "url": "https://panorays.com/blog/supply-chain-attack-examples/"
-    },
-    {
-      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public ...",
-      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html"
-    },
-    {
-      "title": "Thousands of Node Developers Compromised by Malware in ...",
+      "title": "Thousands of Node Developers Compromised by Malware in Popular npm Packages",
       "url": "https://dailysecurityreview.com/security-spotlight/thousands-of-node-developers-compromised-by-malware-in-popular-npm-packages/"
-    },
-    {
-      "title": "Malicious npm Packages Hide CryBound RAT in SVG File to Steal ...",
-      "url": "https://cybersecuritynews.com/crybound-rat/"
     },
     {
       "title": "npm and PyPI Malware Database: Malicious Packages | OX.Radar",
       "url": "https://www.ox.security/ox-radar/packages/"
     },
     {
-      "title": "Hundreds of NPM Packages Compromised in Self-Replicating ...",
-      "url": "https://dailysecurityreview.com/cyber-security/hundreds-of-npm-packages-compromised-in-self-replicating-supply-chain-attack/"
+      "title": "Malicious npm Packages Hide CryBound RAT in SVG File to Steal Passwords ...",
+      "url": "https://cybersecuritynews.com/crybound-rat/"
     },
     {
-      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to ...",
-      "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html"
-    },
-    {
-      "title": "Malicious PyPI Packages Now Stay Hidden Until a Common ...",
-      "url": "https://thehackernews.com/expert-insights/2026/12/malicious-pypi-packages-now-stay-hidden.html"
+      "title": "New Malicious Packages in npm and PyPI Tied to Lazarus Group",
+      "url": "https://dailysecurityreview.com/cyber-security/new-malicious-packages-in-npm-and-pypi-tied-to-lazarus-group/"
     },
     {
       "title": "How do I check if a PyPI package is malicious? - ox.security",
       "url": "https://www.ox.security/ox-radar/answers/pypi/how-to-check-if-a-pypi-package-is-malicious/"
     },
     {
-      "title": "DevGating: The PyPI Malware That Stays Silent Until It Finds ...",
-      "url": "https://www.island.io/blog/devgating-the-pypi-malware-that-stays-silent-until-it-finds-a-developer"
+      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock ...",
+      "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html"
+    },
+    {
+      "title": "Malicious PyPI Packages Now Stay Hidden Until a Common Library Is Loaded",
+      "url": "https://thehackernews.com/expert-insights/2026/12/malicious-pypi-packages-now-stay-hidden.html"
+    },
+    {
+      "title": "GitHub Action Supply Chain Attack Exposes CI/CD Secrets",
+      "url": "https://dailysecurityreview.com/security-spotlight/github-action-supply-chain-attack-exposes-ci-cd-secrets/"
+    },
+    {
+      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub ...",
+      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html"
+    },
+    {
+      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About ...",
+      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
+    },
+    {
+      "title": "Update on the May 2026 GitHub security incident",
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"
     }
   ]
 }
