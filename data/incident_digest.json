@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-31T15:12:11.083072+00:00",
+  "generated_at": "2027-01-01T15:44:18.663714+00:00",
   "model": "llama3.2:3b",
   "search_backend": "DuckDuckGo via duckduckgo-search (open source, no API key)",
-  "digest_markdown": "The article discusses a recent threat to the Python Package Index (PyPI) repository, where malicious packages were found to be using the victim's Python dependencies as a key to unlock the payload. The attack, dubbed \"DevGating,\" uses a novel technique where the malicious payload is split across two packages from different PyPI accounts, making it difficult to detect using traditional static analysis.\n\nHere are the key points from the article:\n\n1. **DevGating attack**: The attack uses the victim's Python dependencies as a key to unlock the payload, making it difficult to detect using traditional static analysis.\n2. **Splitting the payload**: The malicious payload is split across two packages from different PyPI accounts, making it hard to detect using traditional static analysis.\n3. **Mailreader and confext packages**: The two packages, mailreader and confext, are used to split the payload. Mailreader ships a working mail parser library, while confext contains the malicious code that unpickles the payload.\n4. **Pickle file**: The malicious payload is stored in a pickle file disguised as a configuration file within the mailreader package.\n5. **.pth file**: The malicious code establishes persistence by means of a .pth file that ensures it runs automatically when the interpreter starts, irrespective of whether the package exists or has been uninstalled.\n6. **Dynamic analysis**: Dynamic analysis is required to detect the malicious behavior, as traditional static analysis may not catch the payload.\n7. **PyPI packages with malicious releases**: The article lists 6 PyPI packages with malicious releases, including mailreader, confext, and others.\n\nTo protect against this attack, it is recommended to:\n\n1. **Use dynamic analysis**: Use dynamic analysis to detect the malicious behavior.\n2. **Monitor PyPI packages**: Monitor PyPI packages for suspicious activity.\n3. **Keep dependencies up-to-date**: Keep Python dependencies up-to-date to prevent exploitation of known vulnerabilities.\n4. **Use secure package managers**: Use secure package managers to manage dependencies and prevent malicious packages from being installed.\n\nBy taking these precautions, developers can reduce the risk of falling victim to the DevGating attack and protect their Python applications from malicious payloads.",
+  "digest_markdown": "Here's a summary of the article:\n\n**Malicious NPM Packages**\n\n* Eight packages were found to be malicious, with identical logic, on PyPI (Python Package Index)\n* The packages were designed to run only when a specific dependency (requests) was already loaded in the process\n* The malicious code was hidden in a pickle file and only ran when the process had already loaded the requests library\n* The packages were able to evade static analysis, sandbox detonation, and functional testing\n\n**How to Check if a PyPI Package is Malicious**\n\n* Check the package's name and PyPI page for release history, maintainers, and provenance warnings\n* Look up the package in a malicious-package database before installing it\n* Use tools like ox.security to scan packages for malware\n\n**GitHub Action Supply Chain Attack**\n\n* A supply chain attack targeting the tj-actions/changed-files GitHub Action exposed CI/CD secrets from thousands of repositories\n* The attack involved a malicious commit that dumped CI/CD secrets from the Runner Worker process into the repositories of projects using the action\n* The vulnerability was exploited by compromising a GitHub Personal Access Token (PAT) belonging to a bot\n* The malicious code made the stolen secrets visible within publicly accessible repository logs, obfuscated as a double-encoded base64 payload\n\n**Best Practices**\n\n* Pin GitHub Actions to specific commit hashes instead of version numbers\n* Rotate any secrets used between March 14th and 15th\n* Review workflows for unexpected output in the 'changed-files' section\n* Update workflows referencing the compromised commit by SHA immediately\n* Ensure you're using a tagged version (e.g., v35, v44.5.1)\n\n**Scope and Impact**\n\n* The compromise is unusually broad and touches multiple core areas of the JavaScript ecosystem\n* Over 30 core @nativescript-community libraries were affected\n* Key Angular ecosystem packages such as ngx-bootstrap and ngx-toastr were identified among the tampered modules\n* The breadth of affected packages has amplified the risk because many downstream projects depend on these modules either directly or transitively.",
   "sources": [
     {
       "title": "Worldwide software supply chain attacks tracker (updated ...",
       "url": "https://www.comparitech.com/software-supply-chain-attacks/"
     },
     {
+      "title": "Agentic offensive framework used in software supply chain ...",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
+    },
+    {
+      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public ...",
+      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html"
+    },
+    {
       "title": "npm Supply Chain Attack Timeline and Defenses for 2026",
       "url": "https://tuxcare.com/blog/npm-supply-chain-attacks/"
     },
     {
-      "title": "GitHub Confirms Wider Impact of Supply-Chain Hack in May",
-      "url": "https://www.bankinfosecurity.com/github-confirms-wider-impact-supply-chain-hack-in-may-a-33688"
-    },
-    {
-      "title": "Deutz Supply Chain Attack Hits Hundreds of Organizations",
-      "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/"
-    },
-    {
-      "title": "Thousands of Node Developers Compromised by Malware in Popular npm Packages",
+      "title": "Thousands of Node Developers Compromised by Malware in ...",
       "url": "https://dailysecurityreview.com/security-spotlight/thousands-of-node-developers-compromised-by-malware-in-popular-npm-packages/"
     },
     {
-      "title": "Malicious npm Packages Hide CryBound RAT in SVG File to Steal Passwords ...",
+      "title": "Malicious npm Packages Hide CryBound RAT in SVG File to Steal ...",
       "url": "https://cybersecuritynews.com/crybound-rat/"
     },
     {
@@ -33,11 +33,11 @@
       "url": "https://www.ox.security/ox-radar/packages/"
     },
     {
-      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package ...",
-      "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html"
+      "title": "Hundreds of NPM Packages Compromised in Self-Replicating ...",
+      "url": "https://dailysecurityreview.com/cyber-security/hundreds-of-npm-packages-compromised-in-self-replicating-supply-chain-attack/"
     },
     {
-      "title": "Malicious PyPI Packages Now Stay Hidden Until a Common Library Is Loaded",
+      "title": "Malicious PyPI Packages Now Stay Hidden Until a Common ...",
       "url": "https://thehackernews.com/expert-insights/2026/12/malicious-pypi-packages-now-stay-hidden.html"
     },
     {
@@ -45,12 +45,12 @@
       "url": "https://www.ox.security/ox-radar/answers/pypi/how-to-check-if-a-pypi-package-is-malicious/"
     },
     {
-      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock ...",
-      "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html"
+      "title": "How to Check Whether a Python Project Installed a Compromised ...",
+      "url": "https://www.c-sharpcorner.com/article/how-to-check-whether-a-python-project-installed-a-compromised-package"
     },
     {
-      "title": "Malicious PyPI packages | isMalicious",
-      "url": "https://ismalicious.com/supply-chain/pypi"
+      "title": "GitHub Action Supply Chain Attack Exposes CI/CD Secrets",
+      "url": "https://dailysecurityreview.com/security-spotlight/github-action-supply-chain-attack-exposes-ci-cd-secrets/"
     }
   ]
 }
